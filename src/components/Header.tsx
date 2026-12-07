@@ -6,7 +6,7 @@ import LanguageToggle from './LanguageToggle';
 import ThemeToggle from './ThemeToggle';
 import { useState, useEffect } from 'react';
 
-export default function Header() {
+export default function Header({ solid = false }: { solid?: boolean }) {
   const t = useTranslations('header');
   const locale = useLocale();
   const [scrolled, setScrolled] = useState(false);
@@ -17,19 +17,20 @@ export default function Header() {
     return () => window.removeEventListener('scroll', handler);
   }, []);
 
+  const solidBackground = solid || scrolled;
   const homeHref = `/${locale}`;
 
   return (
     <header
       className="fixed top-0 left-0 right-0 z-50 transition-all duration-300"
       style={{
-        background: scrolled ? 'var(--bg-secondary)' : 'transparent',
-        borderBottom: scrolled ? '1px solid var(--border-color)' : 'none',
-        backdropFilter: scrolled ? 'blur(12px)' : 'none',
+        background: solidBackground ? 'var(--bg-secondary)' : 'transparent',
+        borderBottom: solidBackground ? '1px solid var(--border-color)' : 'none',
+        backdropFilter: solidBackground ? 'blur(12px)' : 'none',
       }}
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6 min-h-16 flex flex-wrap items-center justify-between">
-        <a href={homeHref} className="font-display text-lg font-semibold tracking-tight" style={{ color: scrolled ? 'var(--text-primary)' : '#fff' }}>
+        <a href={homeHref} className="font-display text-lg font-semibold tracking-tight" style={{ color: solidBackground ? 'var(--text-primary)' : '#fff' }}>
           Diukivskyi Sad
         </a>
 
@@ -37,9 +38,9 @@ export default function Header() {
           {(['gallery', 'reviews', 'map', 'landmarks'] as const).map((section) => (
             <a
               key={section}
-              href={`/${locale}/#${section}`}
+              href={section === 'landmarks' ? homeHref + '/nearby' : homeHref + '/#' + section}
               className="whitespace-nowrap text-sm font-medium transition-colors"
-              style={{ color: scrolled ? 'var(--text-secondary)' : 'rgba(255,255,255,0.85)' }}
+              style={{ color: solidBackground ? 'var(--text-secondary)' : 'rgba(255,255,255,0.85)' }}
             >
               {t(section)}
             </a>

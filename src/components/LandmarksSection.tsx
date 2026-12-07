@@ -1,6 +1,9 @@
-import { useTranslations, useMessages } from 'next-intl';
+import { useTranslations, useMessages, useLocale } from 'next-intl';
+import { nearbyLocale } from '@/data/nearby';
+import { nearbyCopy } from '@/data/nearby-copy';
 
 export default function LandmarksSection() {
+  const locale = nearbyLocale(useLocale());
   const t = useTranslations('landmarks');
   const tMap = useTranslations('mapSection');
   const messages = useMessages() as any;
@@ -27,6 +30,10 @@ export default function LandmarksSection() {
         >
           {t('intro')}
         </p>
+
+        <a href={`/${locale}/nearby`} className="mb-6 inline-block font-medium text-[var(--accent)] underline">
+          {nearbyCopy[locale].browse}
+        </a>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {items.map((item, i) => (

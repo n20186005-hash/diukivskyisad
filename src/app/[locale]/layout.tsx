@@ -15,75 +15,6 @@ const ogImageUrl = `${baseUrl}/gallery/diukivskyi-sad%20(2).jpg`;
 // Park / TouristAttraction structured data (Schema.org / JSON-LD)
 // Binds the domain entity to the real-world geographic landmark for Google.
 // alternateName covers the native spellings users search in RU and UK.
-const touristAttractionSchema = (description: string) => ({
-  '@context': 'https://schema.org',
-  '@type': ['TouristAttraction', 'Park'],
-  '@id': `${baseUrl}/#attraction`,
-  name: 'Diukivskyi Sad (Дюківський Сад)',
-  alternateName: [
-    'Дюківський Сад',
-    'Дюківський сад',
-    'Дюківський парк',
-    'Дюковський сад',
-    'Дюковський парк',
-    'Дюковский парк',
-    'Дюковский сад',
-    'Парк Дюка',
-    "Duke's Garden",
-    'Duke Garden',
-    'Dyukovsky Park',
-    'Dyukivsky Park',
-  ],
-  description: description || 'Visitor guide to Diukivskyi Sad in Odesa, Odesa Oblast, Ukraine.',
-  url: `${baseUrl}/`,
-  image: [
-    ogImageUrl,
-    `${baseUrl}/gallery/diukivskyi-sad%20(3).jpg`,
-    `${baseUrl}/gallery/diukivskyi-sad%20(1).jpg`,
-  ],
-  isAccessibleForFree: true,
-  publicAccess: true,
-  address: {
-    '@type': 'PostalAddress',
-    streetAddress: "Rozkydailivs'ka St, 56",
-    addressLocality: 'Odesa',
-    addressRegion: 'Odesa Oblast',
-    postalCode: '65000',
-    addressCountry: 'UA',
-  },
-  geo: {
-    '@type': 'GeoCoordinates',
-    latitude: 46.4822407,
-    longitude: 30.7046189,
-  },
-  openingHoursSpecification: {
-    '@type': 'OpeningHoursSpecification',
-    dayOfWeek: [
-      'Monday',
-      'Tuesday',
-      'Wednesday',
-      'Thursday',
-      'Friday',
-      'Saturday',
-      'Sunday',
-    ],
-    opens: '00:00',
-    closes: '23:59',
-  },
-  amenityFeature: [
-    { '@type': 'LocationFeatureSpecification', name: 'Free entry', value: true },
-    { '@type': 'LocationFeatureSpecification', name: 'Pets allowed', value: true },
-    { '@type': 'LocationFeatureSpecification', name: 'Children playground', value: true },
-  ],
-  hasMap: 'https://maps.app.goo.gl/drj7Vr1ua1Lsm4UM8',
-  sameAs: [
-    'https://maps.app.goo.gl/drj7Vr1ua1Lsm4UM8',
-    'https://www.tourism.gov.ua/',
-    'https://omr.gov.ua/',
-    'https://oda.od.gov.ua/',
-  ],
-});
-
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
 }
@@ -170,7 +101,6 @@ export default async function LocaleLayout({
 
   setRequestLocale(locale);
   const messages = await getMessages();
-  const schema = touristAttractionSchema(((messages as any)?.meta?.description as string) ?? '');
 
   const langMap: Record<string, string> = {
     'zh': 'zh-CN',
@@ -207,11 +137,6 @@ export default async function LocaleLayout({
         <meta name="mobile-web-app-capable" content="yes" />
         <meta name="apple-mobile-web-app-title" content="Diukivskyi Sad" />
         <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-        {/* Structured data: Park / TouristAttraction */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
-        />
         <script
           dangerouslySetInnerHTML={{
             __html: `

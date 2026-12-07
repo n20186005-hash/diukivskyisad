@@ -1,4 +1,4 @@
-import { setRequestLocale } from 'next-intl/server';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
 import Intro from '@/components/Intro';
@@ -22,6 +22,78 @@ import SourcesSection from '@/components/SourcesSection';
 import MapEmbed from '@/components/MapEmbed';
 import Footer from '@/components/Footer';
 
+const baseUrl = 'https://diukivskyisad.com';
+const ogImageUrl = baseUrl + '/gallery/diukivskyi-sad%20(2).jpg';
+
+const touristAttractionSchema = (description: string) => ({
+  '@context': 'https://schema.org',
+  '@type': ['TouristAttraction', 'Park'],
+  '@id': `${baseUrl}/#attraction`,
+  name: 'Diukivskyi Sad (Дюківський Сад)',
+  alternateName: [
+    'Дюківський Сад',
+    'Дюківський сад',
+    'Дюківський парк',
+    'Дюковський сад',
+    'Дюковський парк',
+    'Дюковский парк',
+    'Дюковский сад',
+    'Парк Дюка',
+    "Duke's Garden",
+    'Duke Garden',
+    'Dyukovsky Park',
+    'Dyukivsky Park',
+  ],
+  description: description || 'Visitor guide to Diukivskyi Sad in Odesa, Odesa Oblast, Ukraine.',
+  url: `${baseUrl}/`,
+  image: [
+    ogImageUrl,
+    `${baseUrl}/gallery/diukivskyi-sad%20(3).jpg`,
+    `${baseUrl}/gallery/diukivskyi-sad%20(1).jpg`,
+  ],
+  isAccessibleForFree: true,
+  publicAccess: true,
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: "Rozkydailivs'ka St, 56",
+    addressLocality: 'Odesa',
+    addressRegion: 'Odesa Oblast',
+    postalCode: '65000',
+    addressCountry: 'UA',
+  },
+  geo: {
+    '@type': 'GeoCoordinates',
+    latitude: 46.4822407,
+    longitude: 30.7046189,
+  },
+  openingHoursSpecification: {
+    '@type': 'OpeningHoursSpecification',
+    dayOfWeek: [
+      'Monday',
+      'Tuesday',
+      'Wednesday',
+      'Thursday',
+      'Friday',
+      'Saturday',
+      'Sunday',
+    ],
+    opens: '00:00',
+    closes: '23:59',
+  },
+  amenityFeature: [
+    { '@type': 'LocationFeatureSpecification', name: 'Free entry', value: true },
+    { '@type': 'LocationFeatureSpecification', name: 'Pets allowed', value: true },
+    { '@type': 'LocationFeatureSpecification', name: 'Children playground', value: true },
+  ],
+  hasMap: 'https://maps.app.goo.gl/drj7Vr1ua1Lsm4UM8',
+  sameAs: [
+    'https://maps.app.goo.gl/drj7Vr1ua1Lsm4UM8',
+    'https://www.tourism.gov.ua/',
+    'https://omr.gov.ua/',
+    'https://oda.od.gov.ua/',
+  ],
+});
+
 export default async function HomePage({
   params,
 }: {
@@ -29,9 +101,12 @@ export default async function HomePage({
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
+  const metadata = await getTranslations('meta');
+  const schema = touristAttractionSchema(metadata('description'));
 
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, '\\u003c') }} />
       <Header />
       <main>
         <Hero />
