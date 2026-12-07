@@ -1,3 +1,5 @@
+import { nearbyLocale } from '@/data/nearby';
+import { environmentalRegister, guideLabels } from '@/data/nearby-visit';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
@@ -102,6 +104,7 @@ export default async function HomePage({
   const { locale } = await params;
   setRequestLocale(locale);
   const metadata = await getTranslations('meta');
+  const park = guideLabels[nearbyLocale(locale)];
   const schema = touristAttractionSchema(metadata('description'));
 
   return (
@@ -110,6 +113,13 @@ export default async function HomePage({
       <Header />
       <main>
         <Hero />
+        <section className="section-padding">
+          <div className="mx-auto max-w-5xl rounded-xl border border-[var(--border-color)] bg-[var(--bg-tertiary)] p-5 sm:p-7">
+            <h2 className="font-display mb-3 text-2xl font-semibold">{park.mainPark}</h2>
+            <p className="mb-3 leading-relaxed text-[var(--text-secondary)]">{park.mainParkManagement}</p>
+            <a href={environmentalRegister} className="text-[var(--accent)] underline">{park.registry}</a>
+          </div>
+        </section>
         <Intro />
         <HistorySection />
         <NatureSection />

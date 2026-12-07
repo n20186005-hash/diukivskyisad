@@ -8,20 +8,32 @@
     "translations": {
       "uk": {
         "name": "Одеський театр опери та балету",
-        "note": "Від Театральної площі обійдіть будівлю до провулка Чайковського. Звідси добре видно вигнутий фасад, яруси арок і скульптури над входом. Нинішню будівлю відкрили 1887 року."
+        "note": "Від Театральної площі обійдіть будівлю до провулка Чайковського. Звідси добре видно вигнутий фасад, яруси арок і скульптури над входом. Нинішню будівлю відкрили 1887 року.",
+        "history": "Театр 1887 року спроєктували віденські архітектори Фельнер і Гельмер. Вигнутий фасад варто зіставити з підковоподібною залою під час вистави.",
+        "photoTip": "Зніміть вигин фасаду й бічне крило навскіс із Театральної площі, потім наблизьтеся до скульптур над входом."
       },
       "en": {
         "name": "Odesa Opera and Ballet Theatre",
-        "note": "Walk around from Theatre Square to Chaikovskoho Lane. Look for the curved façade, tiers of arches and sculpture above the entrance. The current theatre opened in 1887."
+        "note": "Walk around from Theatre Square to Chaikovskoho Lane. Look for the curved façade, tiers of arches and sculpture above the entrance. The current theatre opened in 1887.",
+        "history": "The theatre opened in 1887 to a design by Viennese architects Fellner and Helmer. Compare the curved exterior with the horseshoe auditorium if attending a performance.",
+        "photoTip": "Shoot diagonally from Theatre Square for the curve and side wing, then move in for the sculpture over the entrance."
       },
       "zh": {
         "name": "敖德萨歌剧与芭蕾舞剧院",
-        "note": "从剧院广场沿建筑外侧走到柴可夫斯基巷，观察弧形立面、分层拱券和门上雕塑。现存剧院于1887年启用。"
+        "note": "从剧院广场沿建筑外侧走到柴可夫斯基巷，观察弧形立面、分层拱券和门上雕塑。现存剧院于1887年启用。",
+        "history": "1887年启用的剧院由维也纳建筑师费尔纳和赫尔默设计，外部的弧形构图与剧场内部的马蹄形观众厅各有看点。",
+        "photoTip": "在剧院广场斜对角拍弧墙和侧翼，走近后再取门楣雕塑。"
       },
       "ru": {
         "name": "Одесский театр оперы и балета",
-        "note": "Обойдите здание от Театральной площади до переулка Чайковского. Отсюда видны изогнутый фасад, ярусы арок и скульптуры над входом. Нынешний театр открыли в 1887 году."
+        "note": "Обойдите здание от Театральной площади до переулка Чайковского. Отсюда видны изогнутый фасад, ярусы арок и скульптуры над входом. Нынешний театр открыли в 1887 году.",
+        "history": "Театр 1887 года спроектировали венские архитекторы Фельнер и Гельмер. Изогнутый фасад интересно сопоставить с подковообразным залом, если идёте на спектакль.",
+        "photoTip": "Снимите кривую фасада и боковое крыло по диагонали с Театральной площади, затем подойдите к скульптурам над входом."
       }
+    },
+    "additionalPhoto": {
+      "image": "/nearby/opera-house-detail.webp",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Odessa-opera-and-ballet-theater-edit.jpg"
     }
   },
   {
@@ -33,44 +45,64 @@
     "translations": {
       "uk": {
         "name": "Потьомкінські сходи",
-        "note": "Почніть з верхнього майданчика. Згори в очі впадають горизонтальні площадки, а знизу — безперервний каскад сходинок. Нижня частина ширша за верхню, що підсилює перспективу."
+        "note": "Почніть з верхнього майданчика. Згори в очі впадають горизонтальні площадки, а знизу — безперервний каскад сходинок. Нижня частина ширша за верхню, що підсилює перспективу.",
+        "history": "Сходи з’єднали верхнє місто XIX століття з узбережжям. Фільм «Броненосець Потьомкін» прославив їх, а розширення маршів підсилює перспективу.",
+        "photoTip": "На відкритому верхньому майданчику зніміть сходи й гавань уздовж осі. Нижній ракурс шукайте лише на відкритій ділянці."
       },
       "en": {
         "name": "Potemkin Stairs",
-        "note": "Start at the upper landing. The landings stand out from above, while from below the steps look continuous. The broader base exaggerates the perspective."
+        "note": "Start at the upper landing. The landings stand out from above, while from below the steps look continuous. The broader base exaggerates the perspective.",
+        "history": "The stairway connected the nineteenth-century city above with the waterfront below. Battleship Potemkin made it a film landmark, and the widening flights exaggerate its depth.",
+        "photoTip": "Use the centreline of the open upper landing for the harbour and stairs. Compare with a low angle only where access is open."
       },
       "zh": {
         "name": "波将金阶梯",
-        "note": "先到上方平台。从上面看，层层休息平台一目了然；从下往上看，台阶像一整段连续的阶梯。下宽上窄的设计强化了透视效果。"
+        "note": "先到上方平台。从上面看，层层休息平台一目了然；从下往上看，台阶像一整段连续的阶梯。下宽上窄的设计强化了透视效果。",
+        "history": "阶梯将十九世纪港口城市的上城和岸边连起来，《战舰波将金号》让它成为电影地标。十段梯道利用宽度变化强化纵深。",
+        "photoTip": "在开放的上方平台沿中心线拍梯道和港湾，想比较两种透视再到开放的低处回拍。"
       },
       "ru": {
         "name": "Потёмкинская лестница",
-        "note": "Начните с верхней площадки. Сверху хорошо видны промежуточные площадки, а снизу ступени сливаются в единый каскад. Расширение книзу усиливает перспективу."
+        "note": "Начните с верхней площадки. Сверху хорошо видны промежуточные площадки, а снизу ступени сливаются в единый каскад. Расширение книзу усиливает перспективу.",
+        "history": "Лестница соединила верхний город XIX века с берегом. Её прославил фильм «Броненосец Потёмкин», а расширение маршей усиливает перспективу.",
+        "photoTip": "С открытой верхней площадки снимите гавань и ступени вдоль оси. Нижний ракурс выбирайте только на открытом участке."
       }
+    },
+    "additionalPhoto": {
+      "image": "/nearby/potemkin-stairs-detail.webp",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Odessa_stairs2.jpg"
     }
   },
   {
     "slug": "city-garden",
     "kind": "public",
-    "address": "Derybasivska Street",
+    "address": "Derybasivska Street, 22",
     "image": "/nearby/city-garden.webp",
     "photoSource": "https://commons.wikimedia.org/wiki/File:Gorsad3.jpg",
     "translations": {
       "uk": {
         "name": "Міський сад",
-        "note": "З Дерибасівської зайдіть до саду й обійдіть центральний фонтан. Алеї та садові скульптури дають змогу роздивитися парк окремо від жвавої торгової вулиці."
+        "note": "З Дерибасівської зайдіть до саду й обійдіть центральний фонтан. Алеї та садові скульптури дають змогу роздивитися парк окремо від жвавої торгової вулиці.",
+        "history": "Один із перших громадських садів старого міста межує з Дерибасівською. Альтанка, фонтан і літературні скульптури поєднують прогулянку з культурою Одеси.",
+        "photoTip": "З краю фонтана зніміть альтанку навскіс, залишаючи гілки в кадрі та вільний прохід на алеї."
       },
       "en": {
         "name": "Odesa City Garden",
-        "note": "Enter from Derybasivska and walk around the central fountain. The paths and garden sculpture give the park a character of its own beside the busy shopping street."
+        "note": "Enter from Derybasivska and walk around the central fountain. The paths and garden sculpture give the park a character of its own beside the busy shopping street.",
+        "history": "One of the old centre’s early public gardens borders Derybasivska Street. Its bandstand, fountain and literary sculptures connect a garden stroll with Odesa’s cultural life.",
+        "photoTip": "Frame the bandstand diagonally from the fountain rim, with branches at the edges and space for people on the paths."
       },
       "zh": {
         "name": "敖德萨城市花园",
-        "note": "从德里巴索夫斯卡街进园，先绕中央喷泉走一圈。花园小径与雕塑把这里和街边热闹的商铺隔开，适合放慢脚步。"
+        "note": "从德里巴索夫斯卡街进园，先绕中央喷泉走一圈。花园小径与雕塑把这里和街边热闹的商铺隔开，适合放慢脚步。",
+        "history": "老城的早期公共花园与德里巴索夫斯卡街相邻。音乐亭、喷泉和文学题材雕塑把园林散步和敖德萨的城市文化串起来。",
+        "photoTip": "从喷泉外缘斜拍音乐亭，用树枝留出边框，给沿小径通行的人留空。"
       },
       "ru": {
         "name": "Городской сад Одессы",
-        "note": "Войдите с Дерибасовской и обойдите центральный фонтан. Аллеи и садовые скульптуры стоит рассмотреть отдельно от оживлённой торговой улицы."
+        "note": "Войдите с Дерибасовской и обойдите центральный фонтан. Аллеи и садовые скульптуры стоит рассмотреть отдельно от оживлённой торговой улицы.",
+        "history": "Один из ранних общественных садов старого центра примыкает к Дерибасовской. Ротонда, фонтан и литературные скульптуры связывают прогулку с культурной жизнью Одессы.",
+        "photoTip": "С края фонтана снимите ротонду по диагонали, оставив ветви по краям кадра и свободный проход."
       }
     }
   },
@@ -83,19 +115,27 @@
     "translations": {
       "uk": {
         "name": "Приморський бульвар",
-        "note": "Пройдіть алеєю від Думської площі. На боці міста простежте ритм фасадів, а з боку схилу шукайте просвіти між деревами в напрямку гавані."
+        "note": "Пройдіть алеєю від Думської площі. На боці міста простежте ритм фасадів, а з боку схилу шукайте просвіти між деревами в напрямку гавані.",
+        "history": "Бульвар уздовж краю плато поєднує історичні фасади й краєвиди гавані. Міська рада та Потьомкінські сходи допомагають зорієнтуватися.",
+        "photoTip": "Шукайте гавань між стовбурами. Розверніться та зніміть нижче, щоб захопити лінію карнизів."
       },
       "en": {
         "name": "Prymorskyi Boulevard",
-        "note": "Follow the avenue from Dumska Square. Look at the rhythm of the façades on the city side and for gaps in the trees towards the harbour on the bluff side."
+        "note": "Follow the avenue from Dumska Square. Look at the rhythm of the façades on the city side and for gaps in the trees towards the harbour on the bluff side.",
+        "history": "The boulevard follows the plateau edge, placing a row of historic façades and harbour views on opposite sides of one walk. City Hall and the Potemkin Stairs are useful landmarks for orientation.",
+        "photoTip": "Look for a harbour view between the trunks, then turn back and lower your angle to catch the continuous roofline."
       },
       "zh": {
         "name": "滨海大道",
-        "note": "从市政广场沿林荫道走。靠城区一侧可看连续的历史建筑立面，靠坡地一侧则能透过树隙望向港湾。"
+        "note": "从市政广场沿林荫道走。靠城区一侧可看连续的历史建筑立面，靠坡地一侧则能透过树隙望向港湾。",
+        "history": "滨海大道借高地边缘布置林荫步道，把历史建筑街墙与港湾景观放在同一条线上。市政厅和波将金阶梯是辨认步道方向的两处节点。",
+        "photoTip": "从林荫道的树列间找港湾视线，回身低一些取景可拍到连续檐口。"
       },
       "ru": {
         "name": "Приморский бульвар",
-        "note": "Пройдите по аллее от Думской площади. Со стороны города присмотритесь к ритму фасадов, а со стороны склона ищите просветы между деревьями в сторону гавани."
+        "note": "Пройдите по аллее от Думской площади. Со стороны города присмотритесь к ритму фасадов, а со стороны склона ищите просветы между деревьями в сторону гавани.",
+        "history": "Бульвар вдоль края плато объединяет исторические фасады и виды гавани. Горсовет и Потёмкинская лестница помогают ориентироваться.",
+        "photoTip": "Ищите гавань между стволами. Затем повернитесь и опустите камеру, чтобы захватить линию карнизов."
       }
     }
   },
@@ -108,19 +148,27 @@
     "translations": {
       "uk": {
         "name": "Дерибасівська вулиця",
-        "note": "Почніть біля Міського саду та йдіть уздовж вітрин. Роздивляйтеся верхні поверхи й балкони історичних будинків, які легко пропустити, дивлячись лише на магазини."
+        "note": "Почніть біля Міського саду та йдіть уздовж вітрин. Роздивляйтеся верхні поверхи й балкони історичних будинків, які легко пропустити, дивлячись лише на магазини.",
+        "history": "Вулиця названа на честь Хосе де Рібаса, причетного до раннього розвитку Одеси. Балкони й ряди вікон над крамницями зберегли масштаб старої торговельної вулиці.",
+        "photoTip": "Від виходу з Міського саду знімайте фасади навскіс, включіть верхні поверхи й окремо роздивіться балконні решітки."
       },
       "en": {
         "name": "Derybasivska Street",
-        "note": "Begin beside the City Garden and follow the shopfronts. Look up at the upper storeys and balconies of the old buildings, which are easy to miss at shop-window level."
+        "note": "Begin beside the City Garden and follow the shopfronts. Look up at the upper storeys and balconies of the old buildings, which are easy to miss at shop-window level.",
+        "history": "The street commemorates José de Ribas, who played a role in Odesa’s early development. Balconies and rows of windows over the shops preserve the scale of an old mixed-use street.",
+        "photoTip": "From the City Garden junction, shoot diagonally along the façades to include the upper floors, then look for balcony railings up close."
       },
       "zh": {
         "name": "德里巴索夫斯卡街",
-        "note": "从城市花园旁起步，沿店面漫步。别只看橱窗，抬头留意老建筑的上层窗户和阳台。"
+        "note": "从城市花园旁起步，沿店面漫步。别只看橱窗，抬头留意老建筑的上层窗户和阳台。",
+        "history": "街名纪念参与敖德萨早期建设的何塞·德里巴斯。商铺上方的阳台与成排窗洞，仍能看出老城商住街区的尺度。",
+        "photoTip": "从城市花园街口沿街斜拍，尽量保留第二、三层窗户，再走近找阳台栏杆。"
       },
       "ru": {
         "name": "Дерибасовская улица",
-        "note": "Начните у Городского сада и идите вдоль витрин. Поднимите взгляд на верхние этажи и балконы старых домов, которые легко пропустить за магазинами."
+        "note": "Начните у Городского сада и идите вдоль витрин. Поднимите взгляд на верхние этажи и балконы старых домов, которые легко пропустить за магазинами.",
+        "history": "Улица названа в честь Хосе де Рибаса, участвовавшего в становлении Одессы. Балконы и ряды окон над магазинами сохранили масштаб старой торговой улицы.",
+        "photoTip": "От выхода из Городского сада снимайте фасады по диагонали, захватите верхние этажи и затем рассмотрите балконные решётки."
       }
     }
   },
@@ -133,20 +181,32 @@
     "translations": {
       "uk": {
         "name": "Думська площа",
-        "note": "Станьте на відкритій частині площі, щоб роздивитися фасад будівлі міської ради в цілому. Звідси Приморський бульвар продовжує маршрут уздовж краю плато."
+        "note": "Станьте на відкритій частині площі, щоб роздивитися фасад будівлі міської ради в цілому. Звідси Приморський бульвар продовжує маршрут уздовж краю плато.",
+        "history": "Площа спочатку мала назву Біржова. Класицистична будівля колишньої біржі тепер слугує міською радою. Біля входу є колонада й алегоричні скульптури.",
+        "photoTip": "З відкритої частини зніміть портик прямо, а збоку — ритм колон і фігури біля входу."
       },
       "en": {
         "name": "Dumska Square",
-        "note": "Stand on the open side of the square for a full view of the city hall façade. Prymorskyi Boulevard continues from here along the edge of the plateau."
+        "note": "Stand on the open side of the square for a full view of the city hall façade. Prymorskyi Boulevard continues from here along the edge of the plateau.",
+        "history": "The square originally took its name from the merchants’ exchange. That Classical building now houses City Hall, with a colonnade and figures linked to commerce.",
+        "photoTip": "Align with the central portico from the open side, then photograph the spacing of the columns and the figures from an angle."
       },
       "zh": {
         "name": "市政广场",
-        "note": "站在广场开阔处看市政厅完整的正面，随后可接滨海大道，继续沿高地边缘行走。"
+        "note": "站在广场开阔处看市政厅完整的正面，随后可接滨海大道，继续沿高地边缘行走。",
+        "history": "广场最初因商人交易所而得名。今天的市政厅沿用这座古典主义建筑，门前柱廊和贸易寓意雕像值得慢看。",
+        "photoTip": "在广场开放一侧对准中央门廊，再从侧边拍柱距和入口旁的雕像。"
       },
       "ru": {
         "name": "Думская площадь",
-        "note": "С открытой части площади виден весь фасад здания горсовета. Отсюда Приморский бульвар продолжает маршрут вдоль края плато."
+        "note": "С открытой части площади виден весь фасад здания горсовета. Отсюда Приморский бульвар продолжает маршрут вдоль края плато.",
+        "history": "Площадь сначала называлась Биржевой. В классическом здании бывшей биржи теперь размещается горсовет. У входа видны колоннада и аллегорические скульптуры.",
+        "photoTip": "С открытой стороны снимите портик прямо, а сбоку — ритм колонн и фигуры у входа."
       }
+    },
+    "additionalPhoto": {
+      "image": "/nearby/dumska-square-detail.webp",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:City_Hall_Odessa_4.jpg"
     }
   },
   {
@@ -158,19 +218,27 @@
     "translations": {
       "uk": {
         "name": "Грецька площа",
-        "note": "Огляньте площу з боку вулиці Грецької, а потім пройдіть до Дерибасівської. Відкритий міський простір між торговими фасадами дає коротку паузу в маршруті центром."
+        "note": "Огляньте площу з боку вулиці Грецької, а потім пройдіть до Дерибасівської. Відкритий міський простір між торговими фасадами дає коротку паузу в маршруті центром.",
+        "history": "Площа зберігає структуру торговельного кварталу. Її назва нагадує про грецьку громаду Одеси, а навколишні фасади обрамляють простір, ширший за сусідні вулиці.",
+        "photoTip": "З відкритого кута біля Грецької візьміть у кадр краї площі й вихід до вулиці."
       },
       "en": {
         "name": "Hretska Square",
-        "note": "Look over the square from Hretska Street, then walk towards Derybasivska. The open space between commercial façades gives you a short break on a walk through the centre."
+        "note": "Look over the square from Hretska Street, then walk towards Derybasivska. The open space between commercial façades gives you a short break on a walk through the centre.",
+        "history": "The square preserves the pattern of the old commercial district, and its name recalls Odesa’s Greek community. The surrounding fronts frame a space broader than the adjacent streets.",
+        "photoTip": "From an open corner on Hretska Street, frame the square’s edges and the opening into the street together."
       },
       "zh": {
         "name": "希腊广场",
-        "note": "从希腊街一侧观察广场，再往德里巴索夫斯卡街走。市中心连续的商业街面在这里打开，适合做步行路线的短暂停留。"
+        "note": "从希腊街一侧观察广场，再往德里巴索夫斯卡街走。市中心连续的商业街面在这里打开，适合做步行路线的短暂停留。",
+        "history": "这座广场延续了老城商业街区的空间格局，名称也提醒人们留意敖德萨历史上的希腊社群。街边建筑围合出一处比周围街巷更宽的空间。",
+        "photoTip": "选希腊街一侧的开阔角落，把广场边缘和通向街道的缺口一起收入画面。"
       },
       "ru": {
         "name": "Греческая площадь",
-        "note": "Осмотрите площадь со стороны Греческой улицы, затем пройдите к Дерибасовской. Открытое пространство среди торговых фасадов удобно для короткой паузы на прогулке по центру."
+        "note": "Осмотрите площадь со стороны Греческой улицы, затем пройдите к Дерибасовской. Открытое пространство среди торговых фасадов удобно для короткой паузы на прогулке по центру.",
+        "history": "Площадь сохраняет планировку торгового квартала. Название связано с греческой общиной Одессы, а фасады обрамляют пространство шире соседних улиц.",
+        "photoTip": "С открытого угла у Греческой включите в кадр границы площади и выход на улицу."
       }
     }
   },
@@ -183,19 +251,27 @@
     "translations": {
       "uk": {
         "name": "Європейська площа",
-        "note": "Обійдіть площу по периметру й подивіться, як вигнуті фасади обрамляють перспективу вулиці. Для прогулянки до моря вийдіть у бік Приморського бульвару."
+        "note": "Обійдіть площу по периметру й подивіться, як вигнуті фасади обрамляють перспективу вулиці. Для прогулянки до моря вийдіть у бік Приморського бульвару.",
+        "history": "Європейська площа лежить на вузлі між старим містом і приморським плато. Вигнуті фасади добре показують, як площа спрямовує погляд у вулиці.",
+        "photoTip": "З краю площі зніміть дугу фасадів у напрямку виходу на вулицю, залишаючись поза проїжджою частиною."
       },
       "en": {
         "name": "Yevropeiska Square",
-        "note": "Walk around the perimeter and see how the curved façades frame the street. Continue towards Prymorskyi Boulevard for the seaward leg of the walk."
+        "note": "Walk around the perimeter and see how the curved façades frame the street. Continue towards Prymorskyi Boulevard for the seaward leg of the walk.",
+        "history": "Yevropeiska Square sits at a junction between the old town and the seaward plateau. Its curved enclosure makes the relationship between streets and façades easy to read.",
+        "photoTip": "Stand at the edge and follow the arc in your frame, letting the façades lead towards the street without stepping into traffic."
       },
       "zh": {
         "name": "欧洲广场",
-        "note": "沿广场外围走，观察弧形建筑立面如何框住街道视线。继续前往滨海大道，可接上朝向海岸的步行段。"
+        "note": "沿广场外围走，观察弧形建筑立面如何框住街道视线。继续前往滨海大道，可接上朝向海岸的步行段。",
+        "history": "欧洲广场位于从老城通往滨海高地的街道节点。围合广场的弧形立面比单栋建筑更能说明这里如何组织城市视线。",
+        "photoTip": "从广场边缘沿弧线取景，让两侧立面引向出街方向，避开行车道。"
       },
       "ru": {
         "name": "Европейская площадь",
-        "note": "Обойдите площадь по периметру и посмотрите, как изогнутые фасады обрамляют перспективу улицы. К морю продолжайте прогулку в сторону Приморского бульвара."
+        "note": "Обойдите площадь по периметру и посмотрите, как изогнутые фасады обрамляют перспективу улицы. К морю продолжайте прогулку в сторону Приморского бульвара.",
+        "history": "Европейская площадь находится на стыке старого города и приморского плато. Изогнутые фасады показывают, как пространство площади направляет взгляд вдоль улиц.",
+        "photoTip": "С края площади снимите дугу фасадов в направлении выхода на улицу, оставаясь вне проезжей части."
       }
     }
   },
@@ -208,19 +284,27 @@
     "translations": {
       "uk": {
         "name": "Спасо-Преображенський собор",
-        "note": "Підійдіть з відкритого боку Соборної площі, де видно дзвіницю та основний об’єм. Собор відбудували після його знесення у XX столітті. Заходьте лише через відкритий вхід і зважайте на богослужіння."
+        "note": "Підійдіть з відкритого боку Соборної площі, де видно дзвіницю та основний об’єм. Собор відбудували після його знесення у XX столітті. Заходьте лише через відкритий вхід і зважайте на богослужіння.",
+        "history": "Знесений і згодом відбудований собор є місцем міської та релігійної пам’яті. Висока дзвіниця контрастує з широким об’ємом храму.",
+        "photoTip": "Знімайте з діагоналі площі, залиште простір над дзвіницею, а портик сфотографуйте зблизька, не заважаючи вірянам."
       },
       "en": {
         "name": "Transfiguration Cathedral",
-        "note": "Approach across Soborna Square for a view of the bell tower and main body. The cathedral was rebuilt after its twentieth-century demolition. Use an open entrance and respect services."
+        "note": "Approach across Soborna Square for a view of the bell tower and main body. The cathedral was rebuilt after its twentieth-century demolition. Use an open entrance and respect services.",
+        "history": "Demolished and later rebuilt, the cathedral is a landmark in Odesa’s civic and religious memory. Its tall bell tower contrasts with the broader body of the church.",
+        "photoTip": "Use the diagonal of the square to leave room above the tower, then photograph the porch from closer in without disturbing worshippers."
       },
       "zh": {
         "name": "主显圣容大教堂",
-        "note": "从主教座堂广场的开阔一侧走近，可同时看清钟楼和主体。这座教堂在二十世纪被拆除后重建。入内请走开放入口，避开礼拜干扰。"
+        "note": "从主教座堂广场的开阔一侧走近，可同时看清钟楼和主体。这座教堂在二十世纪被拆除后重建。入内请走开放入口，避开礼拜干扰。",
+        "history": "教堂经历拆除和重建，是敖德萨城市历史与宗教记忆的一处地标。钟楼的竖向轮廓与教堂主体的横向体量形成对照。",
+        "photoTip": "用广场对角线给钟楼留出上方空间，近景再拍门廊，避开礼拜中的人群。"
       },
       "ru": {
         "name": "Спасо-Преображенский собор",
-        "note": "Подойдите со стороны открытой части Соборной площади, откуда видны колокольня и основной объём. Собор воссоздали после сноса в XX веке. Входите через открытый вход и учитывайте службы."
+        "note": "Подойдите со стороны открытой части Соборной площади, откуда видны колокольня и основной объём. Собор воссоздали после сноса в XX веке. Входите через открытый вход и учитывайте службы.",
+        "history": "Снесённый и затем восстановленный собор стал частью городской и религиозной памяти. Высокая колокольня контрастирует с широким объёмом храма.",
+        "photoTip": "Снимайте с диагонали площади, оставив место над колокольней, а портик сфотографируйте ближе, не мешая прихожанам."
       }
     }
   },
@@ -233,20 +317,32 @@
     "translations": {
       "uk": {
         "name": "Одеська філармонія",
-        "note": "З тротуару на вулиці Буніна роздивіться високі арки колишньої Нової біржі. Будівлю, створену для торгових зібрань, тепер використовують для концертів."
+        "note": "З тротуару на вулиці Буніна роздивіться високі арки колишньої Нової біржі. Будівлю, створену для торгових зібрань, тепер використовують для концертів.",
+        "history": "Зала постала як Нова біржа для торговельних зібрань. Високі арки та масивний фасад нагадують про розквіт портової торгівлі.",
+        "photoTip": "З кута вулиці Буніна зніміть арки навскіс, потім відступіть, щоб охопити вхід і оздоблення над ним."
       },
       "en": {
         "name": "Odesa Philharmonic Hall",
-        "note": "From the pavement on Bunina Street, look at the tall arches of the former New Exchange. Built for commercial gatherings, the building now houses concerts."
+        "note": "From the pavement on Bunina Street, look at the tall arches of the former New Exchange. Built for commercial gatherings, the building now houses concerts.",
+        "history": "The hall began as Odesa’s New Exchange, designed for commercial gatherings. The tall arches and substantial façade reflect the confidence of the trading port.",
+        "photoTip": "Shoot the arches and street frontage diagonally from a Bunina Street corner, then step back to include the ornament above the entrance."
       },
       "zh": {
         "name": "敖德萨爱乐音乐厅",
-        "note": "从布尼纳街人行道看原新交易所的高大拱券。为商业集会而建的建筑，如今用作音乐会场。"
+        "note": "从布尼纳街人行道看原新交易所的高大拱券。为商业集会而建的建筑，如今用作音乐会场。",
+        "history": "音乐厅前身是敖德萨新交易所，设计服务于商业集会。高大的拱门和厚重的立面，保留了港口贸易兴盛时期的建筑气势。",
+        "photoTip": "从布尼纳街的转角斜拍拱门和沿街立面，稍后退可把入口与上方细节放进同一画面。"
       },
       "ru": {
         "name": "Одесская филармония",
-        "note": "С тротуара на улице Бунина рассмотрите высокие арки бывшей Новой биржи. Здание строили для торговых собраний, а сегодня здесь проходят концерты."
+        "note": "С тротуара на улице Бунина рассмотрите высокие арки бывшей Новой биржи. Здание строили для торговых собраний, а сегодня здесь проходят концерты.",
+        "history": "Зал построили как Новую биржу для торговых собраний. Высокие арки и массивный фасад напоминают о расцвете портовой торговли.",
+        "photoTip": "С угла улицы Бунина снимите арки по диагонали, затем отступите, чтобы включить вход и декор над ним."
       }
+    },
+    "additionalPhoto": {
+      "image": "/nearby/philharmonic-detail.webp",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Bunina-15-250.jpg"
     }
   },
   {
@@ -258,19 +354,27 @@
     "translations": {
       "uk": {
         "name": "Одеський театр ляльок",
-        "note": "Почніть біля афіш на вулиці Пастера. Для родин головне — вибрати виставу за віком дитини та мовою, а біля входу звірити час і номер зали."
+        "note": "Почніть біля афіш на вулиці Пастера. Для родин головне — вибрати виставу за віком дитини та мовою, а біля входу звірити час і номер зали.",
+        "history": "Обласний театр ляльок відомий дитячими постановками, але має й вистави для дорослих. На афіші звірте вік і мову.",
+        "photoTip": "З тротуару на Пастера зніміть вхід та афішу. Під час вистави дотримуйтеся правил театру."
       },
       "en": {
         "name": "Odesa Puppet Theatre",
-        "note": "Start at the posters on Pasteur Street. For a family visit, choose a show by the child's age and language, then confirm the start time and room at the entrance."
+        "note": "Start at the posters on Pasteur Street. For a family visit, choose a show by the child's age and language, then confirm the start time and room at the entrance.",
+        "history": "The regional puppet theatre is known for children’s productions and also offers performances for adults. The programme boards help match the show and its language to your group.",
+        "photoTip": "Photograph the entrance and programme board from the Pasteur Street pavement, and follow the theatre’s rules once a performance begins."
       },
       "zh": {
         "name": "敖德萨木偶剧院",
-        "note": "先到巴斯德街的海报栏。亲子同行可按孩子年龄和演出语言选剧，到入口再核对开演时间和剧场。"
+        "note": "先到巴斯德街的海报栏。亲子同行可按孩子年龄和演出语言选剧，到入口再核对开演时间和剧场。",
+        "history": "州立木偶剧院长期以儿童节目为主，也安排成人场次。现场宜先看当日海报，按演出年龄与语言选择。",
+        "photoTip": "在巴斯德街的公共人行道拍入口和剧目牌，演出中按剧场规则处理拍摄。"
       },
       "ru": {
         "name": "Одесский театр кукол",
-        "note": "Начните у афиш на улице Пастера. Для семейного визита выберите спектакль по возрасту ребёнка и языку, а у входа проверьте время и зал."
+        "note": "Начните у афиш на улице Пастера. Для семейного визита выберите спектакль по возрасту ребёнка и языку, а у входа проверьте время и зал.",
+        "history": "Областной театр кукол известен детскими постановками, но в программе есть и спектакли для взрослых. На афише проверьте возраст и язык.",
+        "photoTip": "С тротуара на Пастера снимите вход и афишу. Во время спектакля соблюдайте правила театра."
       }
     }
   },
@@ -283,19 +387,27 @@
     "translations": {
       "uk": {
         "name": "Вулиця Гоголя",
-        "note": "Почніть з боку Сабанєєвого мосту й пройдіть вулицею Гоголя. Зверніть увагу на різні балкони й ліпнину сусідніх будинків, не заходячи до приватних дворів."
+        "note": "Почніть з боку Сабанєєвого мосту й пройдіть вулицею Гоголя. Зверніть увагу на різні балкони й ліпнину сусідніх будинків, не заходячи до приватних дворів.",
+        "history": "На Гоголя відчувається характер міських особняків і житлових будинків межі XIX–XX століть. Порівняйте балконні кронштейни, обрамлення вікон і карнизи сусідніх фасадів.",
+        "photoTip": "Біля повороту зніміть вулицю навскіс із тротуару. Розглядаючи деталі, не перекривайте виїзди."
       },
       "en": {
         "name": "Hoholia Street",
-        "note": "Start on the Sabaneiv Bridge side and follow Hoholia Street. Compare the balconies and mouldings on neighbouring buildings from the pavement, and keep out of private courtyards."
+        "note": "Start on the Sabaneiv Bridge side and follow Hoholia Street. Compare the balconies and mouldings on neighbouring buildings from the pavement, and keep out of private courtyards.",
+        "history": "Hoholia Street retains the character of the old city’s late nineteenth- and early twentieth-century residences. Compare balcony brackets, window frames and cornices across neighbouring buildings.",
+        "photoTip": "Use the bend in the street for an angled shot along the pavement, then take details without blocking driveways."
       },
       "zh": {
         "name": "果戈理街",
-        "note": "从萨巴涅耶夫桥一侧进入果戈理街，沿人行道比较相邻建筑的阳台和灰泥装饰，私人院落留在街上观赏。"
+        "note": "从萨巴涅耶夫桥一侧进入果戈理街，沿人行道比较相邻建筑的阳台和灰泥装饰，私人院落留在街上观赏。",
+        "history": "果戈理街一带保留了十九至二十世纪之交老城宅邸与公寓街面的观感。比起只看一座楼，沿街对照阳台支架、窗框和檐口更有意思。",
+        "photoTip": "在街道转折处沿人行道取斜线构图，近拍窗框和阳台时也留意车辆出入口。"
       },
       "ru": {
         "name": "Улица Гоголя",
-        "note": "Начните со стороны Сабанеева моста и пройдите по улице Гоголя. С тротуара сравните балконы и лепнину соседних домов, не заходя в частные дворы."
+        "note": "Начните со стороны Сабанеева моста и пройдите по улице Гоголя. С тротуара сравните балконы и лепнину соседних домов, не заходя в частные дворы.",
+        "history": "На Гоголя сохранился характер особняков и жилых домов рубежа XIX–XX веков. Сравните кронштейны балконов, оконные рамы и карнизы соседних фасадов.",
+        "photoTip": "У поворота снимите улицу по диагонали с тротуара. При съёмке деталей не перекрывайте выезды."
       }
     }
   },
@@ -308,44 +420,60 @@
     "translations": {
       "uk": {
         "name": "Кірха Святого Павла",
-        "note": "Відступіть до протилежного тротуару на Новосельського, щоб побачити вежу разом із порталом. Кірха розповідає про лютеранську громаду міста."
+        "note": "Відступіть до протилежного тротуару на Новосельського, щоб побачити вежу разом із порталом. Кірха розповідає про лютеранську громаду міста.",
+        "history": "Кірха нагадує про історію лютеранської громади Одеси. Шпиль і арки порталу спрямовують погляд угору.",
+        "photoTip": "З протилежного тротуару зніміть шпиль цілком, а зблизька — арки порталу."
       },
       "en": {
         "name": "St Paul’s Lutheran Church",
-        "note": "Step back to the opposite pavement on Novoselskoho Street for the tower and portal together. The church tells part of the story of the city’s Lutheran community."
+        "note": "Step back to the opposite pavement on Novoselskoho Street for the tower and portal together. The church tells part of the story of the city’s Lutheran community.",
+        "history": "St Paul’s records the history of Odesa’s Lutheran community. The pointed spire and layered entrance arches draw the eye upward.",
+        "photoTip": "Frame the full spire from the opposite pavement, then move closer for the portal arches."
       },
       "zh": {
         "name": "圣保罗路德教堂",
-        "note": "从诺沃谢利斯科霍街对侧人行道看塔楼和门廊的组合。教堂是了解敖德萨路德宗社群历史的一站。"
+        "note": "从诺沃谢利斯科霍街对侧人行道看塔楼和门廊的组合。教堂是了解敖德萨路德宗社群历史的一站。",
+        "history": "圣保罗教堂见证了敖德萨路德宗社群的历史。立面用陡尖塔和层层拱形入口组织竖向视线。",
+        "photoTip": "从诺沃谢利斯科霍街对侧拍含尖顶的全景，再取门廊的拱形细部。"
       },
       "ru": {
         "name": "Лютеранская кирха Святого Павла",
-        "note": "С противоположного тротуара на Новосельского видны башня и портал. Кирха знакомит с историей лютеранской общины города."
+        "note": "С противоположного тротуара на Новосельского видны башня и портал. Кирха знакомит с историей лютеранской общины города.",
+        "history": "Кирха напоминает об истории лютеранской общины Одессы. Шпиль и арки портала ведут взгляд вверх.",
+        "photoTip": "С противоположного тротуара снимите шпиль целиком, а вблизи — арки портала."
       }
     }
   },
   {
     "slug": "holy-trinity-cathedral",
     "kind": "worship",
-    "address": "Katerynynska Street",
+    "address": "Katerynynska Street, 55",
     "image": "/nearby/holy-trinity-cathedral.webp",
     "photoSource": "https://commons.wikimedia.org/wiki/File:Greek_church.jpg",
     "translations": {
       "uk": {
         "name": "Свято-Троїцький собор",
-        "note": "Підійдіть з Катерининської вулиці й огляньте вхід із тротуару. Собор пов’язаний з історією грецької православної громади Одеси."
+        "note": "Підійдіть з Катерининської вулиці й огляньте вхід із тротуару. Собор пов’язаний з історією грецької православної громади Одеси.",
+        "history": "Храм заснувала грецька православна громада Одеси. Будівля є пам’яткою національного значення. Зіставте колони входу й баню.",
+        "photoTip": "З протилежного боку Катерининської зніміть портик і баню разом."
       },
       "en": {
         "name": "Holy Trinity Cathedral",
-        "note": "Approach from Katerynynska Street and look at the entrance from the pavement. The cathedral is tied to the history of Odesa’s Greek Orthodox community."
+        "note": "Approach from Katerynynska Street and look at the entrance from the pavement. The cathedral is tied to the history of Odesa’s Greek Orthodox community.",
+        "history": "Founded by Odesa’s Greek Orthodox community, the church is listed as a Ukrainian monument of national importance. Compare the entrance columns with the dome above.",
+        "photoTip": "From across Katerynynska Street, frame both the portico and dome."
       },
       "zh": {
         "name": "圣三一主教座堂",
-        "note": "从卡捷琳尼斯卡街走近，在人行道上观察教堂入口。这里与敖德萨希腊东正教社群的历史相连。"
+        "note": "从卡捷琳尼斯卡街走近，在人行道上观察教堂入口。这里与敖德萨希腊东正教社群的历史相连。",
+        "history": "圣三一教堂由敖德萨希腊东正教社群兴建，建筑列入乌克兰国家级文化遗产名录。入口的柱列与穹顶的布局适合从街上对照观察。",
+        "photoTip": "在卡捷琳尼斯卡街对侧拍正立面，让柱廊和穹顶都入镜。"
       },
       "ru": {
         "name": "Свято-Троицкий собор",
-        "note": "Подойдите с Екатерининской улицы и осмотрите вход с тротуара. Собор связан с историей греческой православной общины Одессы."
+        "note": "Подойдите с Екатерининской улицы и осмотрите вход с тротуара. Собор связан с историей греческой православной общины Одессы.",
+        "history": "Храм основан греческой православной общиной Одессы. Здание внесено в национальный реестр памятников. Сравните колонны у входа с куполом.",
+        "photoTip": "С противоположной стороны Екатерининской снимите портик и купол вместе."
       }
     }
   },
@@ -358,19 +486,27 @@
     "translations": {
       "uk": {
         "name": "Свято-Іллінський храм",
-        "note": "На підході від вокзалу зверніть увагу на бані над щільною міською забудовою. Найзручніше спочатку оглянути силует із тротуару."
+        "note": "На підході від вокзалу зверніть увагу на бані над щільною міською забудовою. Найзручніше спочатку оглянути силует із тротуару.",
+        "history": "Іллінський храм стоїть у кварталах між центром і вокзалом. Зіставте цегляний фасад із високою покрівлею в щільній забудові.",
+        "photoTip": "Знімайте передню частину навскіс із боку вокзалу, залишаючи проміжок між гілками й вежею."
       },
       "en": {
         "name": "St Elijah Church",
-        "note": "On the approach from the railway station, look for the domes above the surrounding buildings. Start by viewing the silhouette from the pavement."
+        "note": "On the approach from the railway station, look for the domes above the surrounding buildings. Start by viewing the silhouette from the pavement.",
+        "history": "St Elijah stands in the blocks linking the centre to the railway station. Compare the street-facing brickwork and the tall roofline to see how the church fits into a busy district.",
+        "photoTip": "Photograph the front from the station-side pavement, leaving space between the trees and the tower."
       },
       "zh": {
         "name": "圣以利亚教堂",
-        "note": "从火车站方向步行时，留意街区上方的教堂圆顶。先在人行道上看清屋顶轮廓，再走近入口。"
+        "note": "从火车站方向步行时，留意街区上方的教堂圆顶。先在人行道上看清屋顶轮廓，再走近入口。",
+        "history": "圣以利亚教堂位于老城通往火车站的街区。对照临街砖墙和高出街面的屋顶，可看出宗教建筑怎样嵌入商业街区。",
+        "photoTip": "从靠近车站方向的人行道斜取前部轮廓，给树枝与塔顶之间留出空间。"
       },
       "ru": {
         "name": "Свято-Ильинский храм",
-        "note": "По дороге от вокзала обратите внимание на купола над городской застройкой. Начните с общего силуэта, который виден с тротуара."
+        "note": "По дороге от вокзала обратите внимание на купола над городской застройкой. Начните с общего силуэта, который виден с тротуара.",
+        "history": "Ильинский храм стоит в кварталах между центром и вокзалом. Сравните кирпичный фасад и высокую кровлю в плотной застройке.",
+        "photoTip": "Снимите переднюю часть по диагонали со стороны вокзала, оставив просвет между ветвями и башней."
       }
     }
   },
@@ -383,19 +519,27 @@
     "translations": {
       "uk": {
         "name": "Свято-Пантелеймонівський храм",
-        "note": "Від привокзальної площі пройдіть до Пантелеймонівської. Звідти добре видно групу бань, що вирізняє храм серед сусідніх будинків."
+        "note": "Від привокзальної площі пройдіть до Пантелеймонівської. Звідти добре видно групу бань, що вирізняє храм серед сусідніх будинків.",
+        "history": "Група бань вирізняє Пантелеймонівський храм у привокзальному районі. За коротку прогулянку можна порівняти силуети вокзалу й храму.",
+        "photoTip": "Зніміть бані з боку привокзальної площі, потім огляньте фасад із кута вулиці, не виходячи на проїжджу частину."
       },
       "en": {
         "name": "St Pantaleon Church",
-        "note": "Walk from the station square to Panteleimonivska Street. The cluster of domes stands out above the neighbouring buildings."
+        "note": "Walk from the station square to Panteleimonivska Street. The cluster of domes stands out above the neighbouring buildings.",
+        "history": "The clustered domes identify St Pantaleon in the station district. The proximity of railway and church gives you two very different silhouettes within a short walk.",
+        "photoTip": "Photograph the domes from the station-square side, then use the street corner for the frontage without stepping into traffic."
       },
       "zh": {
         "name": "圣潘捷列伊蒙教堂",
-        "note": "从站前广场走到潘捷列伊蒙街，教堂成组的圆顶在邻近建筑间很醒目。"
+        "note": "从站前广场走到潘捷列伊蒙街，教堂成组的圆顶在邻近建筑间很醒目。",
+        "history": "站前街区的圣潘捷列伊蒙教堂以成组圆顶为辨识点。车站大楼与宗教建筑相距不远，短途换乘也能看到两种截然不同的城市轮廓。",
+        "photoTip": "从站前广场一侧拍圆顶群，避开车流，再转到街口看立面。"
       },
       "ru": {
         "name": "Свято-Пантелеимоновский храм",
-        "note": "От привокзальной площади пройдите к Пантелеймоновской. Группа куполов выделяет храм среди соседних домов."
+        "note": "От привокзальной площади пройдите к Пантелеймоновской. Группа куполов выделяет храм среди соседних домов.",
+        "history": "Группа куполов выделяет Пантелеимоновский храм у вокзала. За короткую прогулку можно сравнить силуэты вокзала и храма.",
+        "photoTip": "Снимите купола со стороны привокзальной площади, затем осмотрите фасад с угла улицы, не выходя на проезжую часть."
       }
     }
   },
@@ -408,19 +552,27 @@
     "translations": {
       "uk": {
         "name": "Свято-Михайлівський монастир",
-        "note": "Підійдіть з Успенської вулиці та зверніть увагу на ворота й основну будівлю. У дворі дотримуйтеся місцевих правил доступу та тиші."
+        "note": "Підійдіть з Успенської вулиці та зверніть увагу на ворота й основну будівлю. У дворі дотримуйтеся місцевих правил доступу та тиші.",
+        "history": "Свято-Михайлівський монастир є жіночою обителлю Одеської єпархії. Ворота, головний корпус і двір відокремлюють вулицю від тихішого простору.",
+        "photoTip": "Почніть зі світлини воріт з Успенської. У дворі спершу запитайте дозволу й не перекривайте вхід."
       },
       "en": {
         "name": "St Michael’s Monastery",
-        "note": "Approach from Uspenska Street and look at the gates and main building. Follow local access and quiet rules if entering the courtyard."
+        "note": "Approach from Uspenska Street and look at the gates and main building. Follow local access and quiet rules if entering the courtyard.",
+        "history": "St Michael’s is a convent of the Odesa diocese. Its gateway, main building and courtyard mark a transition from the street to a quieter religious space.",
+        "photoTip": "Begin with the gate from Uspenska Street. Ask before taking photos inside and keep the entrance clear."
       },
       "zh": {
         "name": "圣米迦勒修道院",
-        "note": "从乌斯片斯卡街走近，先看院门和主楼。若庭院开放，入内遵守通行和安静要求。"
+        "note": "从乌斯片斯卡街走近，先看院门和主楼。若庭院开放，入内遵守通行和安静要求。",
+        "history": "圣米迦勒修道院是敖德萨教区的女子修道院。院门、主楼与庭院形成从市街到相对安静的宗教空间的过渡。",
+        "photoTip": "先从乌斯片斯卡街拍正门。院内拍摄先询问工作人员，入口前保持通行。"
       },
       "ru": {
         "name": "Свято-Михайловский монастырь",
-        "note": "Подойдите с Успенской улицы и осмотрите ворота и главный корпус. Во дворе соблюдайте местные правила доступа и тишины."
+        "note": "Подойдите с Успенской улицы и осмотрите ворота и главный корпус. Во дворе соблюдайте местные правила доступа и тишины.",
+        "history": "Свято-Михайловский монастырь — женская обитель Одесской епархии. Ворота, главный корпус и двор образуют переход от улицы к тихому пространству.",
+        "photoTip": "Начните со снимка ворот с Успенской. Во дворе сначала спросите разрешение и не перекрывайте вход."
       }
     }
   },
@@ -433,19 +585,27 @@
     "translations": {
       "uk": {
         "name": "Собор Успіння Богородиці",
-        "note": "Шукайте собор на Успенській вулиці в центрі. З протилежного тротуару можна охопити поглядом дзвіницю й фасад разом."
+        "note": "Шукайте собор на Успенській вулиці в центрі. З протилежного тротуару можна охопити поглядом дзвіницю й фасад разом.",
+        "history": "Цей Успенський собор розташований на Успенській вулиці, окремо від однойменного монастиря на півдні міста. Світлий фасад, стрілчасті отвори й дзвіниця вирізняються на вулиці.",
+        "photoTip": "З протилежного тротуару на Успенській зніміть дзвіницю та вхід у вертикальному кадрі."
       },
       "en": {
         "name": "Assumption Cathedral",
-        "note": "Look for the cathedral on Uspenska Street in the centre. The opposite pavement offers a view of the bell tower and façade together."
+        "note": "Look for the cathedral on Uspenska Street in the centre. The opposite pavement offers a view of the bell tower and façade together.",
+        "history": "This Assumption Cathedral is on Uspenska Street, distinct from the Dormition Monastery in the south. The pale façade, pointed openings and bell tower stand out along the street.",
+        "photoTip": "Frame the bell tower and main door vertically from the opposite side of Uspenska Street."
       },
       "zh": {
         "name": "圣母安息主教座堂",
-        "note": "这座教堂在市中心的乌斯片斯卡街。站到对面人行道，可以把钟楼和立面一并看清。"
+        "note": "这座教堂在市中心的乌斯片斯卡街。站到对面人行道，可以把钟楼和立面一并看清。",
+        "history": "这座圣母安息主教座堂在乌斯片斯卡街，与城南同名的圣母安息修道院是两个地点。浅色外墙、尖拱开口和钟楼在街面上很醒目。",
+        "photoTip": "从乌斯片斯卡街对侧取钟楼与正门的纵向构图。"
       },
       "ru": {
         "name": "Успенский собор",
-        "note": "Ищите собор на Успенской улице в центре. С противоположного тротуара колокольня и фасад видны вместе."
+        "note": "Ищите собор на Успенской улице в центре. С противоположного тротуара колокольня и фасад видны вместе.",
+        "history": "Этот Успенский собор расположен на Успенской улице отдельно от одноимённого монастыря на юге. Светлый фасад, стрельчатые проёмы и колокольня выделяются на улице.",
+        "photoTip": "С противоположного тротуара на Успенской снимите колокольню и вход вертикально."
       }
     }
   },
@@ -458,19 +618,27 @@
     "translations": {
       "uk": {
         "name": "Костел Святого Климента",
-        "note": "На Балківській відшукайте вхід до католицького храму. Для огляду зовні зупиніться на тротуарі, а перед відвідуванням служби звірте парафіяльні оголошення."
+        "note": "На Балківській відшукайте вхід до католицького храму. Для огляду зовні зупиніться на тротуарі, а перед відвідуванням служби звірте парафіяльні оголошення.",
+        "history": "Костел Святого Климента на Балківській відображає різноманіття релігійних громад Одеси. Його фасад і вхід вирізняються серед житлових будинків.",
+        "photoTip": "З тротуару зніміть вхід і бічну стіну навскіс, не зупиняючись на сходах."
       },
       "en": {
         "name": "St Clement Church",
-        "note": "Find the Catholic church entrance on Balkivska Street. View the exterior from the pavement and check parish notices if you plan to attend a service."
+        "note": "Find the Catholic church entrance on Balkivska Street. View the exterior from the pavement and check parish notices if you plan to attend a service.",
+        "history": "St Clement is a Catholic church in the Balkivska Street area, reflecting Odesa’s varied religious communities. The frontage and porch are distinct from the neighbouring houses.",
+        "photoTip": "From the street pavement, take an angled shot of the porch and side wall without setting up on the steps."
       },
       "zh": {
         "name": "圣克莱孟教堂",
-        "note": "沿巴尔基夫斯卡街寻找天主教堂入口。看外观可停在人行道上，参加弥撒前先看堂区公告。"
+        "note": "沿巴尔基夫斯卡街寻找天主教堂入口。看外观可停在人行道上，参加弥撒前先看堂区公告。",
+        "history": "圣克莱孟教堂是巴尔基夫斯卡街一带的天主教堂，体现了敖德萨宗教社群的多样性。外墙、门廊与周围普通街屋形成对照。",
+        "photoTip": "站在街侧人行道斜拍门廊与侧墙，不在入口台阶停留布置。"
       },
       "ru": {
         "name": "Костёл Святого Климента",
-        "note": "Найдите вход в католический храм на Балковской. Осмотрите здание с тротуара, а перед посещением службы проверьте приходские объявления."
+        "note": "Найдите вход в католический храм на Балковской. Осмотрите здание с тротуара, а перед посещением службы проверьте приходские объявления.",
+        "history": "Костёл Святого Климента на Балковской отражает разнообразие религиозных общин Одессы. Фасад и вход отличаются от соседних жилых домов.",
+        "photoTip": "С тротуара снимите вход и боковую стену по диагонали, не задерживаясь на ступенях."
       }
     }
   },
@@ -483,19 +651,27 @@
     "translations": {
       "uk": {
         "name": "Бродська синагога",
-        "note": "З вулиці роздивіться стрілчасті вікна колишньої синагоги. Вона має окрему історію від діючих синагог і є зупинкою для огляду архітектури ззовні."
+        "note": "З вулиці роздивіться стрілчасті вікна колишньої синагоги. Вона має окрему історію від діючих синагог і є зупинкою для огляду архітектури ззовні.",
+        "history": "Бродську синагогу XIX століття та її огорожу внесено до переліку місцевих пам’яток. Її вирізняють стрілчасті вікна і наріжне положення.",
+        "photoTip": "На розі Пушкінської та Жуковського огляньте фасад і бічну стіну, не заходячи за огорожу."
       },
       "en": {
         "name": "Brody Synagogue",
-        "note": "Look at the pointed windows of the former synagogue from the street. Its history is distinct from Odesa’s active synagogues and the exterior is the focus of this stop."
+        "note": "Look at the pointed windows of the former synagogue from the street. Its history is distinct from Odesa’s active synagogues and the exterior is the focus of this stop.",
+        "history": "The nineteenth-century Brody Synagogue and its fence appear in the local heritage register. Pointed windows and the corner position distinguish this former synagogue.",
+        "photoTip": "Use the Pushkinska and Zhukovskoho junction to see the front and side without crossing the fence."
       },
       "zh": {
         "name": "布罗迪犹太会堂",
-        "note": "从街上看原会堂的尖拱窗。这里适合停留观察建筑外观，和城内仍举行宗教活动的会堂各有不同历史。"
+        "note": "从街上看原会堂的尖拱窗。这里适合停留观察建筑外观，和城内仍举行宗教活动的会堂各有不同历史。",
+        "history": "布罗迪犹太会堂兴建于十九世纪，建筑和围栏均载入敖德萨地方文化遗产名录。尖拱窗与街角位置是辨认旧会堂的线索。",
+        "photoTip": "从普希金街与茹科夫斯基街交会处看侧墙与正面，不越过围栏。"
       },
       "ru": {
         "name": "Бродская синагога",
-        "note": "С улицы рассмотрите стрельчатые окна бывшей синагоги. У неё своя история, отличная от действующих синагог Одессы, а главный объект осмотра здесь — фасад."
+        "note": "С улицы рассмотрите стрельчатые окна бывшей синагоги. У неё своя история, отличная от действующих синагог Одессы, а главный объект осмотра здесь — фасад.",
+        "history": "Бродская синагога XIX века и её ограда включены в перечень местных памятников. Её отличают стрельчатые окна и расположение на углу.",
+        "photoTip": "С перекрёстка Пушкинской и Жуковского рассмотрите фасад и боковую стену, не заходя за ограду."
       }
     }
   },
@@ -508,19 +684,27 @@
     "translations": {
       "uk": {
         "name": "Головна синагога Одеси",
-        "note": "Підійдіть з Єврейської вулиці й відшукайте головний вхід. Місце належить до живої релігійної історії міста, тому щодо входу та фотографування запитуйте на місці."
+        "note": "Підійдіть з Єврейської вулиці й відшукайте головний вхід. Місце належить до живої релігійної історії міста, тому щодо входу та фотографування запитуйте на місці.",
+        "history": "Головна синагога на Єврейській — зупинка в історії єврейської громади порту. Роздивіться яруси аркових вікон і вісь входу.",
+        "photoTip": "Знімайте фасад із вулиці. Перед входом або зйомкою заходів отримайте згоду громади."
       },
       "en": {
         "name": "Odesa Main Synagogue",
-        "note": "Approach along Yevreiska Street and locate the main entrance. This is part of the city’s living religious history, so ask locally about access and photography."
+        "note": "Approach along Yevreiska Street and locate the main entrance. This is part of the city’s living religious history, so ask locally about access and photography.",
+        "history": "The Main Synagogue on Yevreiska Street is a stop in the history of the port’s Jewish community. Look for tiers of arched windows aligned with the main entrance.",
+        "photoTip": "Frame the façade from the public street. Get permission before entering or photographing activities."
       },
       "zh": {
         "name": "敖德萨大犹太会堂",
-        "note": "沿犹太街走到正门。这是一处仍有宗教活动的地点，入内和拍照请先征询现场人员。"
+        "note": "沿犹太街走到正门。这是一处仍有宗教活动的地点，入内和拍照请先征询现场人员。",
+        "history": "敖德萨大犹太会堂在犹太街，是这座港口城市犹太社群历史的一站。街景中可留意多层拱窗与主入口的中轴。",
+        "photoTip": "只在公共街面取立面，入内或拍摄活动前先获会堂同意。"
       },
       "ru": {
         "name": "Главная синагога Одессы",
-        "note": "Подойдите по Еврейской улице к главному входу. Это часть живой религиозной истории города, поэтому вопрос входа и съёмки уточняйте на месте."
+        "note": "Подойдите по Еврейской улице к главному входу. Это часть живой религиозной истории города, поэтому вопрос входа и съёмки уточняйте на месте.",
+        "history": "Главная синагога на Еврейской — часть истории еврейской общины порта. Рассмотрите ярусы арочных окон и ось входа.",
+        "photoTip": "Снимайте фасад с улицы. Перед входом или съёмкой мероприятий получите согласие общины."
       }
     }
   },
@@ -533,19 +717,27 @@
     "translations": {
       "uk": {
         "name": "Арабський культурний центр",
-        "note": "З Рішельєвської огляньте арки й оздоблення фасаду. Для відвідування приміщень зверніться до працівників центру біля входу."
+        "note": "З Рішельєвської огляньте арки й оздоблення фасаду. Для відвідування приміщень зверніться до працівників центру біля входу.",
+        "history": "Арабський культурний центр додає старому місту іншу архітектурну мову. Спочатку огляньте силует даху, потім арки та геометричний декор.",
+        "photoTip": "З тротуару зніміть дах цілком, а зблизька — групу арок разом з оздобленням."
       },
       "en": {
         "name": "Arab Cultural Centre",
-        "note": "From Richelievska Street, look at the arches and decorated frontage. Ask centre staff at the entrance before visiting interior spaces."
+        "note": "From Richelievska Street, look at the arches and decorated frontage. Ask centre staff at the entrance before visiting interior spaces.",
+        "history": "The Arab Cultural Centre adds a different architectural vocabulary to the old city. Read the roofline first, then the arched openings and geometric ornament.",
+        "photoTip": "Take in the roof from the pavement, then step closer for one group of arches and its ornament."
       },
       "zh": {
         "name": "阿拉伯文化中心",
-        "note": "从里舍利耶夫斯卡街看拱门和立面装饰。想参观室内，可先在入口向工作人员询问。"
+        "note": "从里舍利耶夫斯卡街看拱门和立面装饰。想参观室内，可先在入口向工作人员询问。",
+        "history": "阿拉伯文化中心给老城街景增添了不同的建筑语言。拱形开口、几何装饰和屋顶轮廓适合由远到近观察。",
+        "photoTip": "先在人行道拍完整屋顶，走近后把一组拱门和装饰同时入镜。"
       },
       "ru": {
         "name": "Арабский культурный центр",
-        "note": "С Ришельевской рассмотрите арки и отделку фасада. Для посещения помещений сначала обратитесь к сотрудникам центра у входа."
+        "note": "С Ришельевской рассмотрите арки и отделку фасада. Для посещения помещений сначала обратитесь к сотрудникам центра у входа.",
+        "history": "Арабский культурный центр добавляет старому городу иной архитектурный язык. Сначала рассмотрите силуэт крыши, затем арки и геометрический декор.",
+        "photoTip": "С тротуара снимите крышу целиком, а вблизи — группу арок с отделкой."
       }
     }
   },
@@ -558,19 +750,27 @@
     "translations": {
       "uk": {
         "name": "Одеський зоопарк",
-        "note": "Від Новорибного та Привозу орієнтуйтеся на вхід із Новощіпного Ряду. Усередині спочатку погляньте на схему вольєрів і добирайте маршрут за тим, скільки часу маєте."
+        "note": "Від Новорибного та Привозу орієнтуйтеся на вхід із Новощіпного Ряду. Усередині спочатку погляньте на схему вольєрів і добирайте маршрут за тим, скільки часу маєте.",
+        "history": "Зоопарк засновано на початку XX століття. Він розташований біля Привозу. З дітьми спершу оберіть головні вольєри й поверніться до входу за схемою.",
+        "photoTip": "Знімайте з облаштованих місць огляду, уникайте відблисків і дотримуйтеся позначок щодо огорож та спалаху."
       },
       "en": {
         "name": "Odesa Zoo",
-        "note": "From the Pryvoz area, look for the Novoshchipnyi Row entrance. Start with the enclosure map and choose a loop that fits the time you have."
+        "note": "From the Pryvoz area, look for the Novoshchipnyi Row entrance. Start with the enclosure map and choose a loop that fits the time you have.",
+        "history": "The zoo dates to the early twentieth century and sits near Pryvoz. With children, choose priority exhibits first and build the visit around the marked paths back to the entrance.",
+        "photoTip": "Use designated viewing spots, avoid reflections and follow the signs on barriers and flash photography."
       },
       "zh": {
         "name": "敖德萨动物园",
-        "note": "从普里沃兹市场一带走到诺沃希普内街入口。入园先看动物展区分布图，再按停留时间选择环线。"
+        "note": "从普里沃兹市场一带走到诺沃希普内街入口。入园先看动物展区分布图，再按停留时间选择环线。",
+        "history": "动物园在二十世纪初创立，现位于普里沃兹市场一带。带孩子游览可先选最想看的展区，再按园内路线回到入口。",
+        "photoTip": "在动物展区的指定观察处拍摄，避开反光角度，遵守围栏与闪光灯标识。"
       },
       "ru": {
         "name": "Одесский зоопарк",
-        "note": "Из района Привоза ориентируйтесь на вход с Новощепного Ряда. Начните со схемы вольеров и подберите маршрут по имеющемуся времени."
+        "note": "Из района Привоза ориентируйтесь на вход с Новощепного Ряда. Начните со схемы вольеров и подберите маршрут по имеющемуся времени.",
+        "history": "Зоопарк основан в начале XX века и находится у Привоза. С детьми сначала выберите главные вольеры, а путь обратно спланируйте по схеме.",
+        "photoTip": "Снимайте с оборудованных мест, избегайте бликов и соблюдайте указания об ограждениях и вспышке."
       }
     }
   },
@@ -583,69 +783,97 @@
     "translations": {
       "uk": {
         "name": "Ботанічний сад ОНУ",
-        "note": "Для огляду колекцій уточніть, через яку ділянку на Французькому бульварі приймають відвідувачів. Сад належить до Одеського національного університету імені Мечникова."
+        "note": "Для огляду колекцій уточніть, через яку ділянку на Французькому бульварі приймають відвідувачів. Сад належить до Одеського національного університету імені Мечникова.",
+        "history": "Університетський сад поєднує науку й колекції рослин на кількох ділянках Французького бульвару. На відкритій алеї зіставте етикетки й форму листя.",
+        "photoTip": "З доріжки зніміть крону й етикетку, не заходячи на ділянки насаджень."
       },
       "en": {
         "name": "Odesa University Botanical Garden",
-        "note": "For the collections, confirm which site on Frantsuzkyi Boulevard is receiving visitors. The garden belongs to Odesa I. I. Mechnikov National University."
+        "note": "For the collections, confirm which site on Frantsuzkyi Boulevard is receiving visitors. The garden belongs to Odesa I. I. Mechnikov National University.",
+        "history": "The university garden combines scientific research and plant collections across more than one site on Frantsuzkyi Boulevard. Compare the labels and leaf forms along the open route.",
+        "photoTip": "Photograph both a canopy and its label from the open path without stepping into planted areas."
       },
       "zh": {
         "name": "敖德萨大学植物园",
-        "note": "参观植物收藏前，先确认法国大道上的哪个园区接待访客。植物园隶属敖德萨梅奇尼科夫国立大学。"
+        "note": "参观植物收藏前，先确认法国大道上的哪个园区接待访客。植物园隶属敖德萨梅奇尼科夫国立大学。",
+        "history": "大学植物园兼具科研与植物收藏功能，法国大道上有不止一处园区。入园后按开放路线对照树木的标签与叶形。",
+        "photoTip": "从开放园路拍树冠和标签两种尺度，别踩入栽培地块。"
       },
       "ru": {
         "name": "Ботанический сад Одесского университета",
-        "note": "Перед осмотром коллекций уточните, на каком участке Французского бульвара принимают посетителей. Сад принадлежит Одесскому национальному университету имени Мечникова."
+        "note": "Перед осмотром коллекций уточните, на каком участке Французского бульвара принимают посетителей. Сад принадлежит Одесскому национальному университету имени Мечникова.",
+        "history": "Университетский сад объединяет науку и коллекции растений на нескольких участках Французского бульвара. На открытой аллее сравните этикетки и форму листьев.",
+        "photoTip": "С дорожки снимите крону и этикетку, не заходя на посадки."
       }
     }
   },
   {
     "slug": "shevchenko-park",
     "kind": "public",
-    "address": "Marazliivska Street",
+    "address": "Marazliivska Street, 1",
     "image": "/nearby/shevchenko-park.webp",
     "photoSource": "https://commons.wikimedia.org/wiki/File:Park_Shevchenko6.jpg",
     "translations": {
       "uk": {
         "name": "Парк Шевченка",
-        "note": "Почніть з боку Маразліївської та рухайтесь широкими алеями. Маршрут можна завершити біля міського входу або продовжити до Ланжерона."
+        "note": "Почніть з боку Маразліївської та рухайтесь широкими алеями. Маршрут можна завершити біля міського входу або продовжити до Ланжерона.",
+        "history": "Парк Шевченка сполучає міські вулиці зі схилом до Ланжерона. Широкі алеї зручні для прогулянки, а меморіальна частина зберігає історію міста.",
+        "photoTip": "Використайте ряди дерев як напрямні лінії. Меморіальну частину знімайте ненав’язливо й здалеку."
       },
       "en": {
         "name": "Shevchenko Park",
-        "note": "Start on the Marazliivska side and follow the broad paths. End at a city-side exit or continue downhill towards Lanzheron."
+        "note": "Start on the Marazliivska side and follow the broad paths. End at a city-side exit or continue downhill towards Lanzheron.",
+        "history": "Shevchenko Park joins the city streets to the slope towards Lanzheron. Its broad avenues favour strolling, while the memorial area preserves part of the city’s history.",
+        "photoTip": "Use the row of trees as a leading line and photograph the memorial area unobtrusively from a distance."
       },
       "zh": {
         "name": "舍甫琴科公园",
-        "note": "从马拉兹利伊夫斯卡街一侧进园，沿宽阔主道走。可从城区侧出园，也可继续朝兰热龙海岸下行。"
+        "note": "从马拉兹利伊夫斯卡街一侧进园，沿宽阔主道走。可从城区侧出园，也可继续朝兰热龙海岸下行。",
+        "history": "舍甫琴科公园连接城区和兰热龙方向的滨海坡地。宽阔林荫道适合散步，纪念区则承载着城市历史记忆。",
+        "photoTip": "把主道树列作为引导线，途经纪念区时远距离、低干扰地拍摄。"
       },
       "ru": {
         "name": "Парк Шевченко",
-        "note": "Начните со стороны Маразлиевской и придерживайтесь широких аллей. Прогулку можно завершить у городского входа или продолжить вниз к Ланжерону."
+        "note": "Начните со стороны Маразлиевской и придерживайтесь широких аллей. Прогулку можно завершить у городского входа или продолжить вниз к Ланжерону.",
+        "history": "Парк Шевченко связывает городские улицы со спуском к Ланжерону. Широкие аллеи удобны для прогулки, а мемориальная часть хранит память города.",
+        "photoTip": "Используйте ряды деревьев для перспективы. Мемориальную часть снимайте ненавязчиво и издалека."
       }
+    },
+    "additionalPhoto": {
+      "image": "/nearby/shevchenko-park-detail.webp",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B4%D0%B5%D1%81%D1%81%D0%B0._%D0%9F%D0%B0%D1%80%D0%BA_%D0%A8%D0%B5%D0%B2%D1%87%D0%B5%D0%BD%D0%BA%D0%BE.jpg"
     }
   },
   {
     "slug": "victory-park",
     "kind": "public",
-    "address": "Shevchenka Avenue",
+    "address": "Shevchenka Avenue, 14",
     "image": "/nearby/victory-park.webp",
     "photoSource": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B4%D0%B5%D1%81%D1%81%D0%B0._%D0%9F%D0%B0%D1%80%D0%BA_%D0%9F%D0%BE%D0%B1%D0%B5%D0%B4%D1%8B..JPG",
     "translations": {
       "uk": {
         "name": "Дендропарк Перемоги",
-        "note": "Підійдіть з проспекту Шевченка й спустіться до ставків. На поворотах алеї відкриваються різні види води й насаджень."
+        "note": "Підійдіть з проспекту Шевченка й спустіться до ставків. На поворотах алеї відкриваються різні види води й насаджень.",
+        "history": "Дендропарк Перемоги поєднує алеї, схили, ставки й насадження. З різних кінців ставка видно різні відображення й лінії дерев.",
+        "photoTip": "Шукайте відображення з відкритої доріжки й тримайтеся рівної поверхні."
       },
       "en": {
         "name": "Victory Arboretum",
-        "note": "Approach from Shevchenka Avenue and head towards the ponds. The bends in the path open different views of the water and trees."
+        "note": "Approach from Shevchenka Avenue and head towards the ponds. The bends in the path open different views of the water and trees.",
+        "history": "Victory Arboretum combines landscaped paths, slopes, ponds and plantings. Opposite ends of the same pond yield different tree lines and reflections.",
+        "photoTip": "Look for clear reflections along the open path and keep on stable ground."
       },
       "zh": {
         "name": "胜利树木园",
-        "note": "从舍甫琴科大道一侧进园，走向池塘。小径转弯处能看到不同角度的水面和树木。"
+        "note": "从舍甫琴科大道一侧进园，走向池塘。小径转弯处能看到不同角度的水面和树木。",
+        "history": "胜利树木园的看点在于人工园路、坡地、池水和植物收藏的组合。同一段水岸两端能拍到不同的树线和倒影。",
+        "photoTip": "沿开放池岸寻找没有栏杆遮住倒影的角度，留在平整路面。"
       },
       "ru": {
         "name": "Дендропарк Победы",
-        "note": "Подойдите с проспекта Шевченко и спуститесь к прудам. На поворотах аллеи открываются разные виды воды и деревьев."
+        "note": "Подойдите с проспекта Шевченко и спуститесь к прудам. На поворотах аллеи открываются разные виды воды и деревьев.",
+        "history": "Дендропарк Победы объединяет аллеи, склоны, пруды и насаждения. С разных концов пруда видны разные отражения и линии деревьев.",
+        "photoTip": "Ищите отражения с открытой дорожки и держитесь ровной поверхности."
       }
     }
   },
@@ -658,44 +886,60 @@
     "translations": {
       "uk": {
         "name": "Преображенський парк",
-        "note": "Від району Привозу перейдіть до паркових алей з боку вулиці Мечникова. Це зупинка для прогулянки під деревами поруч із ринковим районом."
+        "note": "Від району Привозу перейдіть до паркових алей з боку вулиці Мечникова. Це зупинка для прогулянки під деревами поруч із ринковим районом.",
+        "history": "Парк лежить на території Першого міського кладовища, пов’язаного з ранніми мешканцями Одеси. Тут поєднані місце пам’яті та сучасна зелена зона.",
+        "photoTip": "З головної алеї зніміть дерева й інформаційні таблички, не турбуючи тих, хто прийшов ушанувати пам’ять."
       },
       "en": {
         "name": "Preobrazhenskyi Park",
-        "note": "From the Pryvoz area, reach the park paths from the Mechnykova Street side. It makes a shaded walking stop beside the market district."
+        "note": "From the Pryvoz area, reach the park paths from the Mechnykova Street side. It makes a shaded walking stop beside the market district.",
+        "history": "The park occupies land of the First City Cemetery, which the city guide links to Odesa’s early residents. The site is both a place of remembrance and present-day green space.",
+        "photoTip": "From a main path, photograph the tree canopy and any interpretive signs without disturbing visitors paying respects."
       },
       "zh": {
         "name": "圣容公园",
-        "note": "从普里沃兹市场一带走到梅奇尼科夫街侧的园路。这里适合在市场区旁走一段树荫路。"
+        "note": "从普里沃兹市场一带走到梅奇尼科夫街侧的园路。这里适合在市场区旁走一段树荫路。",
+        "history": "圣容公园位于原第一市立公墓用地，城市旅游资料记录了这里与早期敖德萨居民的关系。游览时可留意其纪念历史与今日公共绿地的并存。",
+        "photoTip": "在人行主道拍林下空间及可见的历史说明，避开正在悼念的访客。"
       },
       "ru": {
         "name": "Преображенский парк",
-        "note": "Из района Привоза подойдите к аллеям со стороны улицы Мечникова. Это остановка для прогулки в тени деревьев рядом с рынком."
+        "note": "Из района Привоза подойдите к аллеям со стороны улицы Мечникова. Это остановка для прогулки в тени деревьев рядом с рынком.",
+        "history": "Парк занимает территорию Первого городского кладбища, связанного с ранними жителями Одессы. Здесь соседствуют место памяти и современная зелёная зона.",
+        "photoTip": "С главной аллеи снимите деревья и информационные таблички, не мешая посетителям, пришедшим почтить память."
       }
     }
   },
   {
     "slug": "luzanivka-hydropark",
     "kind": "public",
-    "address": "Mykolaivska Road",
+    "address": "Mykolaivska Road, 172A",
     "image": "/nearby/luzanivka-hydropark.webp",
     "photoSource": "https://commons.wikimedia.org/wiki/File:Luzanivka_Hydropark_01.jpg",
     "translations": {
       "uk": {
         "name": "Гідропарк Лузанівка",
-        "note": "З Миколаївської дороги йдіть до паркової частини в напрямку берега. Зупиніться на відкритій ділянці, щоб зіставити лінію дерев з широким прибережним простором."
+        "note": "З Миколаївської дороги йдіть до паркової частини в напрямку берега. Зупиніться на відкритій ділянці, щоб зіставити лінію дерев з широким прибережним простором.",
+        "history": "Лузанівка входить до північної прибережної зеленої смуги Одеси. Міська програма передбачає утримання й реконструкцію парку. Зверніть увагу на перехід від дерев до узбережжя.",
+        "photoTip": "З відкритої алеї зніміть дерева й прибережний простір у широкому кадрі, оминаючи закриті зони."
       },
       "en": {
         "name": "Luzanivka Hydropark",
-        "note": "From Mykolaivska Road, head through the park towards the shore. Pause in an open spot to compare the line of trees with the broad coastal space."
+        "note": "From Mykolaivska Road, head through the park towards the shore. Pause in an open spot to compare the line of trees with the broad coastal space.",
+        "history": "Luzanivka forms part of northern Odesa’s coastal green belt. The city lists the park in its maintenance and rehabilitation programme. Look for the transition from trees to open coastal space.",
+        "photoTip": "Use a wide frame from an open park path, keeping clear of closed coastal sections."
       },
       "zh": {
         "name": "卢扎尼夫卡滨水公园",
-        "note": "从米科拉伊夫斯卡路穿过园区走向海岸。在开阔处停步，看树带与宽阔海岸之间的变化。"
+        "note": "从米科拉伊夫斯卡路穿过园区走向海岸。在开阔处停步，看树带与宽阔海岸之间的变化。",
+        "history": "卢扎尼夫卡公园是敖德萨北部沿海绿带的一段，市府将同名公园列入维护和重整项目。游览重心可放在树带、开放空地与海岸相接处。",
+        "photoTip": "在开阔园路用横幅把树列与沿海空地并排纳入，避开封闭岸段。"
       },
       "ru": {
         "name": "Гидропарк Лузановка",
-        "note": "От Николаевской дороги идите через парк в сторону берега. На открытом участке виден переход от линии деревьев к широкому прибрежному пространству."
+        "note": "От Николаевской дороги идите через парк в сторону берега. На открытом участке виден переход от линии деревьев к широкому прибрежному пространству.",
+        "history": "Лузановка входит в северную прибрежную зелёную полосу Одессы. Городская программа предусматривает содержание и реконструкцию парка. Обратите внимание на переход от деревьев к берегу.",
+        "photoTip": "С открытой аллеи снимите деревья и берег широким кадром, обходя закрытые зоны."
       }
     }
   },
@@ -708,20 +952,32 @@
     "translations": {
       "uk": {
         "name": "Мис Ланжерон",
-        "note": "Спустіться від парку Шевченка до набережної та шукайте відкритий огляд Чорного моря з пішохідної частини. Тримайтеся поза огородженими ділянками."
+        "note": "Спустіться від парку Шевченка до набережної та шукайте відкритий огляд Чорного моря з пішохідної частини. Тримайтеся поза огородженими ділянками.",
+        "history": "Ланжерон — орієнтир на межі Одеси й Чорного моря. Відкритий мис контрастує з тінистими алеями парку Шевченка на підході.",
+        "photoTip": "З відкритої набережної зніміть мис і горизонт. За високих хвиль тримайтеся внутрішнього боку доріжки."
       },
       "en": {
         "name": "Cape Lanzheron",
-        "note": "Walk down from Shevchenko Park to the promenade and look for an open Black Sea view from the pedestrian path. Stay outside closed areas."
+        "note": "Walk down from Shevchenko Park to the promenade and look for an open Black Sea view from the pedestrian path. Stay outside closed areas.",
+        "history": "Lanzheron is a landmark where the city meets the Black Sea. Its exposed cape contrasts with the avenues of Shevchenko Park on the approach.",
+        "photoTip": "Frame the cape and horizon from an open promenade. In rough seas, stay on the inland side of the path."
       },
       "zh": {
         "name": "兰热龙海岬",
-        "note": "从舍甫琴科公园下到滨海步道，在步行区找黑海的开阔视角，绕开设有围挡的路段。"
+        "note": "从舍甫琴科公园下到滨海步道，在步行区找黑海的开阔视角，绕开设有围挡的路段。",
+        "history": "兰热龙一带是敖德萨城区与黑海相接的一处海岸地标。海岬视角和舍甫琴科公园的林荫环境不同，适合连走一段比较地形。",
+        "photoTip": "从开放步道把海岬轮廓和水平线纳入横幅，遇大浪留在步道内侧。"
       },
       "ru": {
         "name": "Мыс Ланжерон",
-        "note": "Спуститесь от парка Шевченко к набережной и ищите открытый вид на Чёрное море с пешеходной дорожки. Не заходите за ограждения."
+        "note": "Спуститесь от парка Шевченко к набережной и ищите открытый вид на Чёрное море с пешеходной дорожки. Не заходите за ограждения.",
+        "history": "Ланжерон — ориентир на границе Одессы и Чёрного моря. Открытый мыс контрастирует с тенистыми аллеями парка Шевченко на подходе.",
+        "photoTip": "С открытой набережной снимите мыс и горизонт. При сильных волнах держитесь внутренней стороны дорожки."
       }
+    },
+    "additionalPhoto": {
+      "image": "/nearby/lanzheron-cape-detail.webp",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Sea_view,_Langeron,_Odessa.JPG"
     }
   },
   {
@@ -733,19 +989,27 @@
     "translations": {
       "uk": {
         "name": "Аркадія",
-        "note": "Ідіть Аркадійською алеєю в напрямку моря. Верхня частина маршруту проходить повз міські заклади, а далі вулиця переходить у прибережний простір."
+        "note": "Ідіть Аркадійською алеєю в напрямку моря. Верхня частина маршруту проходить повз міські заклади, а далі вулиця переходить у прибережний простір.",
+        "history": "Аркадія розвивалася як приморська зона відпочинку. Торговельна алея переходить у простори біля моря в міру спуску.",
+        "photoTip": "З відкритої верхньої частини зніміть море, використавши спуск як напрямну лінію. Доступ до пляжу перевірте окремо."
       },
       "en": {
         "name": "Arkadiia Waterfront",
-        "note": "Follow Arkadiiska Alley towards the sea. The upper section passes urban businesses before the route opens towards the waterfront."
+        "note": "Follow Arkadiiska Alley towards the sea. The upper section passes urban businesses before the route opens towards the waterfront.",
+        "history": "Arkadiia developed as a seaside leisure district. The commercial walkway and the spaces near the water are best understood as a descent through changing terrain.",
+        "photoTip": "From the open upper walk, frame the sea with the sloping route as a leading line. Check beach access separately."
       },
       "zh": {
         "name": "阿尔卡季亚海滨",
-        "note": "沿阿尔卡季亚步行街朝海走。上段有餐饮和商铺，往下逐渐进入开阔的滨海空间。"
+        "note": "沿阿尔卡季亚步行街朝海走。上段有餐饮和商铺，往下逐渐进入开阔的滨海空间。",
+        "history": "阿尔卡季亚是敖德萨的海滨休闲区。步行街的商业设施与靠海的休闲空间紧邻，适合沿地势变化安排路线。",
+        "photoTip": "在开放的上段步道向海取景，让坡道引导视线。沙滩开放状态与步行街通行分开查看。"
       },
       "ru": {
         "name": "Аркадия",
-        "note": "Идите по Аркадийской аллее к морю. Верхняя часть проходит мимо городских заведений, затем маршрут выходит к прибрежному пространству."
+        "note": "Идите по Аркадийской аллее к морю. Верхняя часть проходит мимо городских заведений, затем маршрут выходит к прибрежному пространству.",
+        "history": "Аркадия развивалась как приморская зона отдыха. Торговая аллея по мере спуска переходит в пространство у моря.",
+        "photoTip": "С открытого верхнего участка снимите море, используя спуск как направляющую линию. Доступ к пляжу проверьте отдельно."
       }
     }
   },
@@ -758,20 +1022,32 @@
     "translations": {
       "uk": {
         "name": "Вокзал Одеса-Головна",
-        "note": "З Привокзальної площі погляньте на симетричний фасад і центральний вхід. Якщо їдете потягом, залиште час на пошук платформи після огляду будівлі."
+        "note": "З Привокзальної площі погляньте на симетричний фасад і центральний вхід. Якщо їдете потягом, залиште час на пошук платформи після огляду будівлі.",
+        "history": "Одеса-Головна є залізничною брамою міста. Центральний вхід, крила будівлі та вісь площі допомагають зорієнтуватися після прибуття.",
+        "photoTip": "Знімайте фасад з відкритої пішохідної частини площі, не заважаючи транспорту та пасажирам, і дотримуйтеся правил зйомки."
       },
       "en": {
         "name": "Odesa-Holovna Railway Station",
-        "note": "From Pryvokzalna Square, look at the symmetrical frontage and central entrance. If taking a train, leave time to find the platform after looking at the building."
+        "note": "From Pryvokzalna Square, look at the symmetrical frontage and central entrance. If taking a train, leave time to find the platform after looking at the building.",
+        "history": "Odesa-Holovna is the city’s railway gateway. Its central entrance, wings and axial forecourt give arriving passengers a clear point of orientation.",
+        "photoTip": "Photograph the exterior from the open pedestrian forecourt. Avoid vehicle and passenger lanes and follow posted photography rules."
       },
       "zh": {
         "name": "敖德萨总站",
-        "note": "从站前广场观察对称的正面和中央入口。准备乘车的话，看完建筑要留出查找站台的时间。"
+        "note": "从站前广场观察对称的正面和中央入口。准备乘车的话，看完建筑要留出查找站台的时间。",
+        "history": "敖德萨总站是城市的铁路门户。中央入口、两翼和轴线清晰的站前广场，让初到车站的旅客容易建立方向感。",
+        "photoTip": "在开放的站前步行区拍摄正立面，避开上落客车辆和旅客通道，遵循现场拍摄规定。"
       },
       "ru": {
         "name": "Вокзал Одесса-Главная",
-        "note": "С Привокзальной площади осмотрите симметричный фасад и центральный вход. Если уезжаете поездом, после осмотра оставьте время на поиск платформы."
+        "note": "С Привокзальной площади осмотрите симметричный фасад и центральный вход. Если уезжаете поездом, после осмотра оставьте время на поиск платформы.",
+        "history": "Одесса-Главная — железнодорожные ворота города. Центральный вход, крылья здания и ось площади помогают ориентироваться после прибытия.",
+        "photoTip": "Снимайте фасад с открытой пешеходной части площади, не мешая транспорту и пассажирам, и соблюдайте правила съёмки."
       }
+    },
+    "additionalPhoto": {
+      "image": "/nearby/railway-station-detail.webp",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Odessa_Railway_Station_(11377964615).jpg"
     }
   }
 ]

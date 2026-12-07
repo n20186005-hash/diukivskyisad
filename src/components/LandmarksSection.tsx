@@ -1,9 +1,12 @@
 import { useTranslations, useMessages, useLocale } from 'next-intl';
-import { nearbyLocale } from '@/data/nearby';
+import { homeHighlights } from '@/data/nearby-visit';
+import { nearbyLocale, nearbyPlaces } from '@/data/nearby';
 import { nearbyCopy } from '@/data/nearby-copy';
 
 export default function LandmarksSection() {
   const locale = nearbyLocale(useLocale());
+  const copy = nearbyCopy[locale];
+  const highlights = homeHighlights.flatMap((slug) => nearbyPlaces.filter((place) => place.slug === slug));
   const t = useTranslations('landmarks');
   const tMap = useTranslations('mapSection');
   const messages = useMessages() as any;
@@ -31,9 +34,21 @@ export default function LandmarksSection() {
           {t('intro')}
         </p>
 
-        <a href={`/${locale}/nearby`} className="mb-6 inline-block font-medium text-[var(--accent)] underline">
-          {nearbyCopy[locale].browse}
-        </a>
+        <div className="mb-9 rounded-xl border border-[var(--border-color)] bg-[var(--bg-tertiary)] p-5 sm:p-6">
+          <h3 className="font-display mb-3 text-xl font-semibold">{copy.title}</h3>
+          <ul className="mb-4 grid gap-x-5 gap-y-3 sm:grid-cols-2 lg:grid-cols-3">
+            {highlights.map((place) => (
+              <li key={place.slug}>
+                <a href={`/${locale}/nearby/${place.slug}`} className="text-[var(--accent)] underline">
+                  {place.translations[locale].name}
+                </a>
+              </li>
+            ))}
+          </ul>
+          <a href={`/${locale}/nearby`} className="font-medium text-[var(--accent)] underline">
+            {copy.browse}
+          </a>
+        </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {items.map((item, i) => (
