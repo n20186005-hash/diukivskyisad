@@ -29,7 +29,7 @@ export default async function NearbyPage({ params }: Props) {
               className="block h-full rounded-xl border border-[var(--border-color)] bg-[var(--bg-tertiary)] p-5 hover:border-[var(--accent)]"
             >
               <h2 className="font-display text-xl font-semibold">{place.translations[locale].name}</h2>
-              <p className="mt-2 text-sm text-[var(--text-secondary)]">{place.address}</p>
+              <p className="mt-2 text-sm text-[var(--text-secondary)]">{place.translations[locale].localAddress}</p>
             </a>
           </li>
         ))}

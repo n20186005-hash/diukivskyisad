@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import NearbyLayout from '@/components/NearbyLayout';
 import { cityGuide, heritageGuide, management, managementLabels, nearbyLocale, nearbyMetadata, nearbyPlaces, siteUrl, visitorSources } from '@/data/nearby';
 import { additionalManagement, attractionSources, guideLabels, routeGroups } from '@/data/nearby-visit';
+import { practical, reviewSnapshots, visitSources } from '@/data/nearby-practical';
 import { nearbyCopy } from '@/data/nearby-copy';
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
@@ -27,9 +28,9 @@ export async function generateMetadata({ params }: Props) {
   };
 }
 
-function Section({ title, children }: { title: string; children: ReactNode }) {
+function Section({ title, children, id }: { title: string; children: ReactNode; id?: string }) {
   return (
-    <section>
+    <section id={id} className="scroll-mt-28">
       <h2 className="font-display mb-3 text-2xl font-semibold sm:text-3xl">{title}</h2>
       <div className="space-y-3 leading-relaxed text-[var(--text-secondary)]">{children}</div>
     </section>
@@ -45,8 +46,22 @@ export default async function AttractionPage({ params }: Props) {
   setRequestLocale(locale);
   const copy = nearbyCopy[locale];
   const guide = guideLabels[locale];
-  const { name, note, history, photoTip } = place.translations[locale];
-  const query = place.translations.uk.name + ', ' + place.address + ', Одеса, Україна';
+  const details = practical[locale];
+  const { name, note, history, photoTip, localAddress, question, answer, headline } = place.translations[locale];
+  const localName = place.translations.uk.name;
+  const query = [localName, place.translations.uk.localAddress, 'Одеса, Україна'].join(', ');
+  const kind = slug === 'railway-station' ? 'station' : place.kind as 'public' | 'worship' | 'venue';
+  const visitSource = visitSources[slug];
+  const snapshot = reviewSnapshots[slug];
+  const rating = snapshot
+    ? `${snapshot.score.toLocaleString(locale, { minimumFractionDigits: 1 })}/5 · ${snapshot.count.toLocaleString(locale)} ${details.reviews}`
+    : undefined;
+  const schedule = {
+    'opera-house': { hours: details.operaHours, price: details.operaPrice },
+    'odesa-zoo': { hours: details.zooHours, price: details.zooPrice },
+    'botanical-garden': { hours: details.botanicalHours, price: details.botanicalPrice },
+  }[slug] ?? { hours: details.accessHours[kind], price: details.price[kind] };
+  const visitLength = `${place.duration} ${details.minute}`;
   const mapUrl = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(query);
   const access = copy.access[place.kind];
   const source = visitorSources[slug] ?? attractionSources[slug];
@@ -57,6 +72,7 @@ export default async function AttractionPage({ params }: Props) {
     worship: guide.unknownWorship,
     venue: guide.unknownVenue,
   };
+  const walkingUrl = 'https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=' + encodeURIComponent(query);
   const transitUrl = 'https://www.google.com/maps/dir/?api=1&travelmode=transit&destination=' + encodeURIComponent(query);
   const group = routeGroups.find((route) => route.includes(slug)) ?? ['luzanivka-hydropark', 'lanzheron-cape'];
   const stop = group.indexOf(slug);
@@ -75,7 +91,7 @@ export default async function AttractionPage({ params }: Props) {
     url,
     image: place.image ? (place.image.startsWith('/') ? siteUrl + place.image : place.image) : undefined,
     hasMap: mapUrl,
-    address: { '@type': 'PostalAddress', streetAddress: place.address, addressLocality: 'Odesa', addressCountry: 'UA' },
+    address: { '@type': 'PostalAddress', streetAddress: place.translations.uk.localAddress, addressLocality: 'Odesa', addressCountry: 'UA' },
   };
 
   return (
@@ -85,8 +101,12 @@ export default async function AttractionPage({ params }: Props) {
       <article className="mt-4 space-y-9">
         <div>
           <h1 className="font-display mb-3 text-4xl font-semibold sm:text-5xl">{name}</h1>
-          <p className="mb-2 text-[var(--text-secondary)]">{place.address} · Odesa</p>
-          <p className="mb-4 max-w-3xl text-sm text-[var(--text-secondary)]">{access}</p>
+          <p className="mb-2 text-lg text-[var(--text-secondary)]">{headline}</p>
+          <p className="mb-2 text-[var(--text-secondary)]">{localAddress}</p>
+          <ul className="mb-4 flex flex-wrap gap-x-5 gap-y-2 text-sm text-[var(--text-secondary)]">
+            <li><a href="#visitor-reviews" className="underline">{rating ?? copy.reviews}</a></li>
+            <li><a href="#opening-hours" className="underline">{details.hours}</a> · {schedule.hours}</li>
+          </ul>
           <a href={mapUrl} className="inline-flex rounded-lg bg-[var(--accent)] px-4 py-2 font-medium text-white">{copy.maps} · {name}</a>
           {place.image && (
             <figure className="mt-6">
@@ -105,34 +125,73 @@ export default async function AttractionPage({ params }: Props) {
             {(documentedManagement || source) && <a className="underline" href={documentedManagement?.source ?? source}>{copy.source}</a>}
           </Section>
         </div>
-        <Section title={guide.tips}>
+        <Section title={details.explore}>
           <p>{note}</p>
         </Section>
+        <Section title={guide.tips}>
+          <p>{details.duration} · {visitLength}</p>
+          <p>{access}</p>
+        </Section>
+        <Section title={details.highlights}>
+          <p>{headline}</p>
+          <ul className="list-disc space-y-2 pl-6">
+            <li><a className="underline" href="#local-history">{details.charm}</a></li>
+            <li><a className="underline" href="#photo-spots">{guide.photo}</a></li>
+            <li><a className="underline" href="#walking-route">{copy.route}</a></li>
+          </ul>
+        </Section>
         <Section title={copy.basics}>
-          <dl className="grid gap-2 rounded-xl bg-[var(--bg-tertiary)] p-4 sm:grid-cols-[max-content_1fr]">
-            <dt className="font-semibold">{copy.location}</dt><dd>{place.address}, Odesa</dd>
-            <dt className="font-semibold">{copy.visit}</dt><dd>{access}</dd>
-          </dl>
+          <table className="w-full border-collapse text-left">
+            <tbody>
+              {([
+                [guide.about, name],
+                [details.kind, details.categories[kind]],
+                [copy.location, `${localAddress} · ${details.city}, ${details.country}`],
+                [details.duration, visitLength],
+                [details.prices, schedule.price],
+                [details.hours, schedule.hours],
+                ...(operator ? [[managementLabels[locale], operator]] : []),
+              ]).map(([label, value]) => (
+                <tr key={label} className="border-b border-[var(--border-color)]">
+                  <th scope="row" className="px-2 py-3 align-top font-semibold sm:w-1/4">{label}</th>
+                  <td className="px-2 py-3">{value}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </Section>
+        <Section title={details.hours} id="opening-hours">
+          <p>{schedule.hours}</p>
+          {visitSource && <a className="underline" href={visitSource}>{copy.source}</a>}
+        </Section>
+        <Section title={details.prices} id="admission">
+          <p>{schedule.price}</p>
+          {visitSource && <a className="underline" href={visitSource}>{copy.source}</a>}
         </Section>
         <Section title={copy.transport}>
           <p>{copy.accessQuestion}</p>
-          <p>{copy.location} · {place.address}</p>
           <div className="flex flex-wrap gap-4">
-            <a href={mapUrl} className="underline">{copy.maps} · {name}</a>
+            <a href={walkingUrl} className="underline">{details.walk}</a>
             <a href={transitUrl} className="underline">{guide.directions}</a>
           </div>
         </Section>
-        <Section title={copy.route}>
-          <ol className="list-decimal space-y-2 pl-6">
-            <li>{copy.location} · {place.address}</li>
-            <li><a href="#photo-spots" className="underline">{guide.photo}</a></li>
-            <li>{nearby[0] ? <>{guide.continuation} · <a href={`/${locale}/nearby/${nearby[0].slug}`} className="underline">{nearby[0].translations[locale].name}</a></> : photoTip}</li>
+        <Section title={details.charm} id="local-history">
+          <p>{history}</p>
+          {source && <a className="underline" href={source}>{copy.source}</a>}
+        </Section>
+        <Section title={copy.route} id="walking-route">
+          <ol className="list-decimal space-y-3 pl-6">
+            <li>{copy.location} · {localAddress} · <a href={walkingUrl} className="underline">{details.walk}</a></li>
+            <li>{note}</li>
+            <li>{photoTip}</li>
+            {nearby[0] && <li>{details.continue} <a href={`/${locale}/nearby/${nearby[0].slug}`} className="underline">{nearby[0].translations[locale].name}</a></li>}
           </ol>
+        </Section>
+        <Section title={details.notice}>
           <p>{copy.safety}</p>
           <a href={cityGuide} className="underline">{copy.cityMap}</a>
         </Section>
-        <div id="photo-spots" className="scroll-mt-28">
-        <Section title={guide.photo}>
+        <Section title={guide.photo} id="photo-spots">
           <p>{photoTip}</p>
           {place.additionalPhoto && (
             <figure>
@@ -142,18 +201,27 @@ export default async function AttractionPage({ params }: Props) {
             </figure>
           )}
         </Section>
-        </div>
         <Section title={copy.stay}><p>{copy.stayHelp}</p></Section>
-        <Section title={copy.reviews}>
+        <Section title={copy.reviews} id="visitor-reviews">
+          {snapshot && <p><strong>{rating}</strong> · <a href={snapshot.source} className="underline">{snapshot.label}</a> · {details.rating}</p>}
           <p>{copy.reviewsHelp}</p>
-          <a href={mapUrl} className="underline">{copy.maps}</a>
+          <a href={mapUrl} className="underline">{copy.maps} · {name}</a>
+        </Section>
+        <Section title={details.location}>
+          <p>{localAddress} · {details.city}, {details.country}</p>
+          {locale !== 'uk' && <p lang="uk">{localName} · {place.translations.uk.localAddress}</p>}
+          <a href={mapUrl} className="underline">{details.directions} · {name}</a>
         </Section>
         <Section title={copy.faq}>
           <dl className="space-y-4">
+            <div><dt className="font-semibold">{question}</dt><dd>{answer}</dd></div>
+            <div><dt className="font-semibold">{details.timeQuestion}</dt><dd>{visitLength}</dd></div>
+            <div><dt className="font-semibold">{details.ticketQuestion}</dt><dd>{schedule.price} {visitSource && <a href={visitSource} className="underline">{copy.source}</a>}</dd></div>
+            <div><dt className="font-semibold">{details.shorterQuestion}</dt><dd>{details.shorter}</dd></div>
             <div><dt className="font-semibold">{guide.cameraQA}</dt><dd><a href="#photo-spots" className="underline">{guide.photo}</a></dd></div>
-            <div><dt className="font-semibold">{copy.questions[1]}</dt><dd>{access}</dd></div>
+            <div><dt className="font-semibold">{copy.questions[1]}</dt><dd>{schedule.hours}</dd></div>
             <div><dt className="font-semibold">{copy.questions[2]}</dt><dd><a href={mapUrl} className="underline">{copy.maps}</a></dd></div>
-            <div><dt className="font-semibold">{guide.accessQA}</dt><dd>{place.address} · <a href={transitUrl} className="underline">{guide.directions}</a></dd></div>
+            <div><dt className="font-semibold">{guide.accessQA}</dt><dd>{localAddress} · <a href={transitUrl} className="underline">{guide.directions}</a></dd></div>
             <div><dt className="font-semibold">{copy.questions[4]}</dt><dd><a href={cityGuide} className="underline">{copy.cityMap}</a></dd></div>
           </dl>
         </Section>
