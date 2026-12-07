@@ -23,7 +23,7 @@ export default function Reviews() {
   const t = useTranslations('reviews');
 
   return (
-    <section id="reviews" className="section-padding">
+    <section id="reviews" className="scroll-mt-28 md:scroll-mt-20 section-padding">
       <div className="max-w-5xl mx-auto">
         <h2
           className="font-display text-3xl sm:text-4xl font-semibold mb-6"

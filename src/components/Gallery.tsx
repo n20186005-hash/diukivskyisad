@@ -63,7 +63,7 @@ export default function Gallery() {
 
   return (
     <>
-      <section id="gallery" className="section-padding" style={{ background: 'var(--bg-secondary)' }}>
+      <section id="gallery" className="scroll-mt-28 md:scroll-mt-20 section-padding" style={{ background: 'var(--bg-secondary)' }}>
         <div className="max-w-6xl mx-auto">
           <h2
             className="font-display text-3xl sm:text-4xl font-semibold mb-2"
