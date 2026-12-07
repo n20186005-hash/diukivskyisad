@@ -63,7 +63,6 @@ export default async function AttractionPage({ params }: Props) {
   }[slug] ?? { hours: details.accessHours[kind], price: details.price[kind] };
   const visitLength = `${place.duration} ${details.minute}`;
   const mapUrl = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(query);
-  const access = copy.access[place.kind];
   const source = visitorSources[slug] ?? attractionSources[slug];
   const documentedManagement = additionalManagement[slug];
   const operator = management[slug]?.[locale] ?? documentedManagement?.text[locale];
@@ -130,7 +129,7 @@ export default async function AttractionPage({ params }: Props) {
         </Section>
         <Section title={guide.tips}>
           <p>{details.duration} · {visitLength}</p>
-          <p>{access}</p>
+          <p>{answer}</p>
         </Section>
         <Section title={details.highlights}>
           <p>{headline}</p>
@@ -144,7 +143,7 @@ export default async function AttractionPage({ params }: Props) {
           <table className="w-full border-collapse text-left">
             <tbody>
               {([
-                [guide.about, name],
+                [details.name, name],
                 [details.kind, details.categories[kind]],
                 [copy.location, `${localAddress} · ${details.city}, ${details.country}`],
                 [details.duration, visitLength],

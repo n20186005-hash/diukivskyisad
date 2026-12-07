@@ -20,6 +20,7 @@ type Practical = {
   notice: string;
   location: string;
   kind: string;
+  name: string;
   duration: string;
   minute: string;
   country: string;
@@ -47,7 +48,7 @@ type Practical = {
 export const practical: Record<Locale, Practical> = {
   zh: {
     explore: '探索景点', highlights: '景区特色', charm: '发现魅力', hours: '开放时间', prices: '门票价格',
-    notice: '游览须知', location: '交通指南与地图', kind: '景点类型', duration: '建议停留', minute: '分钟',
+    notice: '游览须知', location: '交通指南与地图', kind: '景点类型', name: '景点名称', duration: '建议停留', minute: '分钟',
     country: '乌克兰', city: '敖德萨', directions: '地点导航', walk: '查看步行路线', rating: '评分记录于 2026 年 12 月 7 日',
     reviews: '条评价', continue: '继续前往', timeQuestion: '第一次到访要留多久？', ticketQuestion: '应该在哪儿看当天的票价？',
     shorterQuestion: '时间紧时怎么缩短游览？', shorter: '先到表中所列入口，把现场路线中的观察点作为终点，再从原路返回。',
@@ -63,7 +64,7 @@ export const practical: Record<Locale, Practical> = {
   },
   en: {
     explore: 'Explore the attraction', highlights: 'Highlights', charm: 'History, architecture and local life', hours: 'Opening hours', prices: 'Admission and prices',
-    notice: 'Before you go', location: 'Address and map', kind: 'Type of attraction', duration: 'Suggested visit', minute: 'minutes',
+    notice: 'Before you go', location: 'Address and map', kind: 'Type of attraction', name: 'Attraction name', duration: 'Suggested visit', minute: 'minutes',
     country: 'Ukraine', city: 'Odesa', directions: 'Get directions', walk: 'Walking directions', rating: 'Rating checked on 7 December 2026',
     reviews: 'reviews', continue: 'Continue to', timeQuestion: 'How much time should I allow for a first visit?', ticketQuestion: 'Where should I check the price for my date?',
     shorterQuestion: 'What is the shortest useful visit?', shorter: 'Start at the listed entrance, make the observation point in the route your turnaround, and return the same way.',
@@ -79,7 +80,7 @@ export const practical: Record<Locale, Practical> = {
   },
   uk: {
     explore: 'Знайомство з місцем', highlights: 'Що подивитися', charm: 'Історія, архітектура й життя міста', hours: 'Години роботи', prices: 'Квитки та ціни',
-    notice: 'Перед відвідуванням', location: 'Адреса й мапа', kind: 'Тип пам’ятки', duration: 'Рекомендований час', minute: 'хв',
+    notice: 'Перед відвідуванням', location: 'Адреса й мапа', kind: 'Тип пам’ятки', name: 'Назва пам’ятки', duration: 'Рекомендований час', minute: 'хв',
     country: 'Україна', city: 'Одеса', directions: 'Прокласти маршрут', walk: 'Пішохідний маршрут', rating: 'Оцінку переглянуто 7 грудня 2026 року',
     reviews: 'відгуків', continue: 'Далі до', timeQuestion: 'Скільки часу виділити на перший візит?', ticketQuestion: 'Де подивитися ціну на обрану дату?',
     shorterQuestion: 'Як скоротити прогулянку?', shorter: 'Почніть від зазначеного входу, дійдіть до точки огляду з маршруту й поверніться тією ж дорогою.',
@@ -95,7 +96,7 @@ export const practical: Record<Locale, Practical> = {
   },
   ru: {
     explore: 'Знакомство с местом', highlights: 'Что посмотреть', charm: 'История, архитектура и жизнь города', hours: 'Часы работы', prices: 'Билеты и цены',
-    notice: 'Перед посещением', location: 'Адрес и карта', kind: 'Тип достопримечательности', duration: 'Рекомендуемое время', minute: 'мин',
+    notice: 'Перед посещением', location: 'Адрес и карта', kind: 'Тип достопримечательности', name: 'Название места', duration: 'Рекомендуемое время', minute: 'мин',
     country: 'Украина', city: 'Одесса', directions: 'Проложить маршрут', walk: 'Пеший маршрут', rating: 'Оценка проверена 7 декабря 2026 года',
     reviews: 'отзывов', continue: 'Далее к', timeQuestion: 'Сколько времени выделить на первый визит?', ticketQuestion: 'Где узнать цену на нужную дату?',
     shorterQuestion: 'Как сократить прогулку?', shorter: 'Начните у указанного входа, дойдите до точки осмотра из маршрута и вернитесь той же дорогой.',
